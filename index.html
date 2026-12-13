@@ -6,21 +6,31 @@
 <title>株式会社頑固 | gann.co.jp</title>
 <meta name="description" content="株式会社頑固 公式ウェブサイト。Official website of Ganko Co., Ltd. (gann.co.jp).">
 <style>
+  /* なごみ極細ゴシック ExtraLight — used on the business card (back). License: 糸FONT,
+     website use permitted. Self-hosted woff2 for rendering this page only. */
+  @font-face {
+    font-family:"Nagomi";
+    src:url("fonts/nagomi-extralight.woff2") format("woff2");
+    font-weight:200;
+    font-style:normal;
+    font-display:swap;
+  }
   :root { --ink:#1a1d21; --muted:#5b6470; --line:#e3e6ea; --accent:#0b57d0; --bg:#fbfbfc; }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,system-ui,sans-serif;
-         color:var(--ink); background:var(--bg); line-height:1.7; -webkit-font-smoothing:antialiased; }
+  body { font-family:"Nagomi","Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,system-ui,sans-serif;
+         font-weight:200; color:var(--ink); background:var(--bg); line-height:1.8; -webkit-font-smoothing:antialiased; }
   .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
   header { padding:72px 0 40px; border-bottom:1px solid var(--line); }
   .wordmark { font-size:14px; letter-spacing:.18em; color:var(--muted); text-transform:lowercase; }
-  h1 { font-size:clamp(28px,6vw,44px); font-weight:700; letter-spacing:.02em; margin-top:8px; }
-  .sub { margin-top:12px; font-size:17px; color:var(--muted); }
+  h1.logo { margin-top:14px; line-height:0; }
+  h1.logo img { height:clamp(46px,9vw,66px); width:auto; display:block; }
+  .sub { margin-top:16px; font-size:17px; color:var(--muted); }
   main { padding:48px 0; }
   .status { display:inline-block; font-size:13px; letter-spacing:.08em; color:var(--accent);
             border:1px solid currentColor; border-radius:999px; padding:4px 14px; margin-bottom:20px; }
   p.lead { font-size:16px; }
   .contact { margin-top:40px; border-top:1px solid var(--line); padding-top:28px; }
-  .contact h2 { font-size:14px; letter-spacing:.12em; color:var(--muted); font-weight:600; margin-bottom:12px; }
+  .contact h2 { font-size:14px; letter-spacing:.12em; color:var(--muted); font-weight:200; margin-bottom:12px; }
   .contact a { color:var(--accent); text-decoration:none; }
   .contact a:hover { text-decoration:underline; }
   .contact ul { list-style:none; }
@@ -33,7 +43,7 @@
   <header>
     <div class="wrap">
       <div class="wordmark">gann.co.jp</div>
-      <h1>株式会社頑固</h1>
+      <h1 class="logo"><img src="ganko-wordmark.svg" alt="株式会社頑固"></h1>
       <p class="sub">Official website — Ganko Co., Ltd.</p>
     </div>
   </header>
