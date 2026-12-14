@@ -3,71 +3,1015 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>株式会社頑固 | gann.co.jp</title>
-<meta name="description" content="株式会社頑固 公式ウェブサイト。Official website of Ganko Co., Ltd. (gann.co.jp).">
-<style>
-  /* なごみ極細ゴシック ExtraLight — used on the business card (back). License: 糸FONT,
-     website use permitted. Self-hosted woff2 for rendering this page only. */
-  @font-face {
-    font-family:"Nagomi";
-    src:url("fonts/nagomi-extralight.woff2") format("woff2");
-    font-weight:200;
-    font-style:normal;
-    font-display:swap;
-  }
-  :root { --ink:#1a1d21; --muted:#5b6470; --line:#e3e6ea; --accent:#0b57d0; --bg:#fbfbfc; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:"Nagomi","Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,system-ui,sans-serif;
-         font-weight:200; color:var(--ink); background:var(--bg); line-height:1.8; -webkit-font-smoothing:antialiased; }
-  .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
-  header { padding:72px 0 40px; border-bottom:1px solid var(--line); }
-  .wordmark { font-size:14px; letter-spacing:.18em; color:var(--muted); text-transform:lowercase; }
-  h1.logo { margin-top:14px; line-height:0; }
-  h1.logo img { height:clamp(46px,9vw,66px); width:auto; display:block; }
-  .sub { margin-top:16px; font-size:17px; color:var(--muted); }
-  main { padding:48px 0; }
-  .status { display:inline-block; font-size:13px; letter-spacing:.08em; color:var(--accent);
-            border:1px solid currentColor; border-radius:999px; padding:4px 14px; margin-bottom:20px; }
-  p.lead { font-size:16px; }
-  .contact { margin-top:40px; border-top:1px solid var(--line); padding-top:28px; }
-  .contact h2 { font-size:14px; letter-spacing:.12em; color:var(--muted); font-weight:200; margin-bottom:12px; }
-  .contact a { color:var(--accent); text-decoration:none; }
-  .contact a:hover { text-decoration:underline; }
-  .contact ul { list-style:none; }
-  .contact li { margin:6px 0; font-size:16px; }
-  .label { display:inline-block; min-width:72px; color:var(--muted); font-size:13px; }
-  footer { border-top:1px solid var(--line); padding:28px 0 48px; font-size:13px; color:var(--muted); }
-</style>
+<title>株式会社頑固｜データを手放さない、自分のAI</title>
+<meta name="description" content="自分のAI。あなたのデータは、あなたの手から離れません。株式会社頑固（長野県）">
+<meta name="theme-color" content="#FBFAF6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社頑固">
+<meta property="og:title" content="株式会社頑固｜データを手放さない、自分のAI">
+<meta property="og:description" content="自分のAI。あなたのデータは、あなたの手から離れません。株式会社頑固（長野県）">
+<meta property="og:url" content="https://gann.co.jp/">
+<meta property="og:image" content="https://gann.co.jp/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gann.co.jp/">
+<link rel="alternate" hreflang="ja" href="https://gann.co.jp/">
+<link rel="alternate" hreflang="en" href="https://gann.co.jp/en/">
+<link rel="alternate" hreflang="x-default" href="https://gann.co.jp/">
+<!-- round 59: the first screen is the arrival; the slogan's outline head
+     is preloaded so it never flashes in the fallback. body-r is not:
+     its face lists local("BIZ UDPGothic") first, and on a machine that
+     has it the preload would be a wasted download (review of round 59) -->
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/head.woff2" crossorigin>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/site.css">
+<!-- round 146: smooth scrolling is a script feature. Without the script the
+     browser's own fragment jump is smooth, and the smooth flight renders the
+     skipped sections on the way (their real heights replace the
+     content-visibility estimates), so a far anchor lands thousands of pixels
+     short. With the script, fixHash() jumps far targets instantly and
+     corrects the arrival; without it, an instant jump lands on the estimates
+     and stays. The class is set at parse time, before first paint. -->
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-  <header>
-    <div class="wrap">
-      <div class="wordmark">gann.co.jp</div>
-      <h1 class="logo"><img src="ganko-wordmark.svg" alt="株式会社頑固"></h1>
-      <p class="sub">Official website — Ganko Co., Ltd.</p>
-    </div>
-  </header>
+<body class="lang-ja">
+<svg class="svg-defs" aria-hidden="true" focusable="false" width="0" height="0"><defs><g id="ganko-mark"><path fill="#1a1a1a" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill" d="m 80.70,110.85 -2.14,-6.44 q 1.17,-4.19 0.78,-8.88 L 78.94,92.5 l 0.78,-3.90 q 0,-2.92 -2.14,-3.71 -1.17,2.05 -3.32,1.66 0,2.53 -2.53,3.32 l -0.87,2.24 -10.54,7.12 -3.80,-1.56 -0.78,-1.75 1.66,-0.87 4.19,0.48 q 5.07,-4.29 9.52,-9.42 4.44,-5.12 7.86,-10.30 v -2.92 Q 75.13,71.60 70.83,71.99 l -2.92,0.87 -2.14,-0.39 -2.53,0.39 -2.92,-2.14 v -1.36 l 2.05,-0.78 q 4.98,0.19 9.76,0.48 3.02,-1.26 6.44,-1.26 1.66,-7.22 1.17,-15.33 -2.44,-1.75 -5.85,-1.75 l -2.53,0.48 -4.29,-0.97 -1.75,0.97 -1.17,3.41 -5.46,3.80 -0.48,-2.53 q 4.68,-4.68 5.76,-10.64 1.07,-5.95 1.07,-12.40 L 67.03,32.34 q 2.14,2.53 1.66,6.44 l -0.78,3.41 0.48,3.32 8.39,2.63 2.53,-0.87 1.66,-22.55 H 82.26 q 1.75,4.19 1.75,8.88 L 83.14,41.71 84.02,47.77 94.27,49.43 95.44,48.94 97.5,49.92 v 2.53 l -3.71,0.39 -9.37,-0.87 q -1.66,6.05 -1.66,12.79 l 0.87,1.75 14.35,2.83 5.07,-0.78 v 1.75 l -1.17,1.66 -5.56,0.48 q -5.95,-1.75 -12.30,-1.75 l -1.75,2.14 q 1.36,8.10 8.59,13.67 L 91.64,87.81 q 7.61,6.44 15.72,11.13 l 0.39,2.05 H 106.09 l -9.37,-4.68 -2.14,-3.32 L 91.25,90.83 83.14,85.17 Q 81.09,97.38 83.63,109.58 Z m -47.07,-12.40 -3.41,-3.90 V 93.28 L 32.36,92.5 V 74.04 l -0.39,-1.17 0.39,-1.26 -0.87,-3.02 h -1.26 l -3.71,3.02 -6.44,5.56 q -5.07,3.32 -11.42,3.32 Q 6.87,80.09 7.36,77.94 16.25,75.80 23.47,69.06 L 31.97,58.41 32.36,52.46 31.48,46.89 Q 23.08,46.01 14.49,44.25 l -0.29,-2.05 q 1.66,-1.36 3.71,-0.87 l 9.37,1.26 2.14,-0.39 2.05,0.39 1.36,-2.53 -0.48,-9.37 2.05,-0.48 q 2.14,3.90 2.63,8.59 L 36.56,40.54 l 0.97,2.05 6.73,0.87 0.39,-1.26 5.46,-0.48 2.63,0.48 1.56,2.53 -2.44,0.78 L 50.62,45.23 q -6.83,1.26 -13.57,2.05 -1.07,6.25 -0.87,12.5 L 39.98,65.74 50.62,74.04 l 0.39,1.75 -1.66,0.87 -9.37,-8.10 -2.92,-1.17 Q 35.58,82.83 35.78,98.45 Z M 186.26,99.92 184.21,99.04 Q 175.23,87.91 171.66,74.18 168.10,60.46 164.39,46.79 q -4.10,0.09 -8.00,-0.87 -2.63,1.36 -5.56,0.87 l -1.56,-0.87 -3.41,0.87 -4.68,-1.26 -0.39,1.26 h -1.75 L 137.34,46.40 q -6.25,1.26 -12.59,2.14 l -3.02,-1.26 -0.39,-1.36 q 5.46,-0.78 11.18,-1.66 5.71,-0.87 11.66,-0.87 10.05,0.97 20.21,-0.39 l 0.29,-6.05 -0.29,-1.66 0.78,-4.29 h 1.66 l 2.14,1.26 0.39,3.41 q -1.75,2.24 -1.26,5.17 l 3.41,2.53 q 7.12,-0.78 14.25,-1.66 l 0.97,2.14 -4.19,1.26 -2.14,-1.26 -0.48,1.66 -7.61,0.39 -1.26,-0.39 L 168.98,50.31 q 0.39,5.95 2.92,11.42 l -0.39,1.26 0.78,1.26 v 1.75 l 1.36,0.48 0.78,2.92 -0.39,1.26 0.87,2.24 -0.48,1.17 q 2.92,7.32 5.95,14.64 3.51,4.19 7.12,8.49 v 1.36 z m -62.50,-5.66 -3.71,-0.78 -0.48,-2.14 16.01,-1.75 q 1.75,-4.19 1.75,-9.37 l 1.66,-0.48 1.26,6.93 -0.39,1.26 3.80,0.87 4.68,-0.48 0.39,1.26 -0.39,-1.26 h -1.26 l -0.48,2.53 -2.44,-0.39 q -3.41,2.14 -7.61,3.02 l -4.68,-0.87 z m 27.05,-5.46 -0.29,-1.26 H 152.18 Z M 138.22,77.94 v -1.56 h -1.26 v -4.68 l 0.39,-1.75 -2.92,-0.87 -1.26,0.39 -4.19,-1.26 -3.90,0.87 q -1.56,-1.26 -1.26,-3.51 l 5.17,-0.29 q 6.64,0 12.98,1.56 l 0.48,1.36 h -1.26 q 0.48,5.95 -2.92,9.76 z m 11.32,-9.76 -4.19,-1.36 -1.17,0.48 L 143.20,66.03 147.5,65.54 l 0.39,1.26 h 1.36 V 65.54 l 3.32,-0.29 4.29,1.26 -5.56,1.66 z m 48.14,-30.27 -1.66,-0.97 Q 190.46,30.97 186.75,24.14 l -0.48,-2.53 2.63,-0.48 1.56,1.26 q 1.75,3.90 3.90,7.71 l 1.17,1.66 3.02,2.63 z m 90.52,71.09 -4.68,-5.07 h -1.26 l -15.72,1.75 -1.26,-0.48 -2.92,0.78 q -8.78,-1.36 -17.77,-0.78 -3.71,0.78 -7.61,3.02 l -2.53,-2.24 v -1.66 q 5.95,-6.83 12.79,-11.52 l 3.71,-6.83 4.68,-6.05 v -1.36 H 251.40 l -1.26,0.48 -2.14,-0.48 -8.10,0.97 -2.05,-2.24 v -1.66 q 6.44,0.39 11.91,-0.87 l 9.17,0.48 19.62,-1.75 q 1.56,0.39 1.17,2.53 -9.27,1.26 -18.16,4.29 L 258.14,84.68 q -2.83,4.68 -6.24,8.88 l -2.14,0.97 -1.26,2.92 L 246.32,98.75 l -0.87,2.53 q 8.49,2.14 18.16,1.26 L 266.25,102.26 280.99,103.43 281.87,100.99 q -4.10,-3.22 -7.22,-7.42 -3.41,-3.41 -4.68,-8.10 h 3.02 q 4.58,8.10 11.42,15.82 l 5.07,5.95 v 1.36 z M 217.03,72.57 215.76,69.64 q 4.68,-5.17 9.37,-9.86 l 1.66,-0.39 1.26,-3.02 1.26,-0.29 10.54,-14.64 q 2.63,-4.29 5.56,-7.81 Q 245.93,31.56 247.5,29.80 l 11.42,-10.64 h 2.14 q 1.75,1.75 1.75,4.29 10.15,8.59 19.23,18.40 9.08,9.81 17.18,20.45 H 297.10 L 288.22,53.82 q -2.53,-3.41 -4.19,-7.32 l -1.75,-0.39 q -7.42,-7.81 -14.74,-15.82 L 266.25,29.80 264.88,28.14 q -2.92,-1.26 -6.25,-2.14 -5.95,4.68 -9.76,10.69 -3.80,6.00 -8.49,11.57 -2.53,4.29 -5.95,7.81 l -1.66,1.26 -0.78,1.17 q -5.56,7.61 -13.57,14.06 z M 272.5,58.51 264.10,57.63 261.95,58.12 q -6.34,-1.26 -13.47,-1.75 l -4.68,0.48 -1.75,-3.90 q 13.37,0.19 26.26,0.87 6.34,0.48 11.81,3.02 z m 62.01,41.21 Q 334.02,85.27 331.09,70.62 h -1.66 l -1.26,2.53 -2.92,0.78 q -0.48,3.12 -2.53,4.68 -2.63,2.24 -5.56,3.12 L 315.85,84.29 314.19,84.78 312.92,81.75 330.31,64.47 331.09,62.42 332.85,61.64 335,59.39 q 2.05,-3.80 4.19,-7.22 l -4.68,-1.26 q -9.76,0.58 -19.43,1.75 l -0.87,-3.12 q 8.49,-1.75 17.38,-2.53 l 0.48,-5.66 -1.26,-15.42 1.56,-0.78 1.75,1.26 q 0.48,8.20 0,16.30 l 2.14,4.29 q 4.68,1.75 9.76,2.53 v 2.14 l -7.32,9.96 -2.44,2.83 11.32,10.83 2.24,0.78 v 2.24 l -2.24,0.29 q -5.27,-5.37 -12.10,-8.49 L 335,76.09 q 1.26,2.24 1.26,4.78 l -0.48,1.26 1.26,6.05 -0.78,2.53 q 1.26,2.53 0.78,5.66 l -0.78,3.32 z m 16.99,-8.49 -2.14,-0.48 V 87.81 q 8.39,-4.78 18.55,-4.29 0.87,-3.90 1.36,-7.81 l -1.36,-10.74 0.48,-1.75 -1.26,-5.07 -2.92,-1.26 -5.95,0.87 q -1.66,-0.87 -1.66,-3.51 5.07,-1.26 10.05,-1.26 l 0.48,-2.53 -0.78,-10.83 2.05,-0.78 2.14,4.78 -0.87,3.41 1.17,5.95 6.05,0.48 2.05,-0.48 7.32,1.26 v 1.75 q -5.56,0.58 -11.03,0 l -3.02,0.87 -1.36,7.32 1.36,6.44 -0.87,2.05 0.48,1.75 -0.48,2.14 1.75,6.05 18.16,0.39 2.63,-0.39 q 3.32,1.26 7.12,0.87 v 1.26 q -3.41,1.75 -7.61,1.75 l -2.44,-0.48 -3.12,0.78 q -6.44,-0.87 -13.08,-0.78 l -4.68,1.75 -1.26,-0.48 -2.44,0.87 -5.17,-0.39 q -4.98,0.78 -9.66,3.41 z m 107.61,25.19 -2.05,-0.87 v -1.75 q 4.29,-4.68 8.15,-9.61 Q 469.08,99.23 472.5,94.16 l 0.87,-2.24 h 2.53 l 0.48,3.02 q -5.66,8.59 -11.62,16.79 l -2.14,0.78 -1.75,3.41 z m 46.58,-5.66 q -6.15,-5.17 -12.10,-9.86 -2.05,0 -3.51,-2.05 l -0.78,-2.14 1.26,-0.48 q 8.69,5.17 15.91,12.40 l 0.48,1.75 z m -89.84,-17.96 -2.24,-1.75 V 89.76 q 4.88,-6.73 6.93,-14.94 l -0.48,-2.53 1.36,-9.37 Q 413.61,60.66 406.38,58.12 l -0.48,-1.26 3.90,-0.39 q 9.47,2.53 20.21,2.53 10.74,0 20.70,1.36 V 61.64 l -4.88,0.78 -5.07,-0.48 -2.14,2.24 -0.78,12.40 1.26,8.00 4.68,0.97 9.96,-0.97 1.26,1.75 q -7.81,1.36 -15.13,2.63 l -3.80,-2.24 -0.48,-4.19 0.48,-1.26 -0.48,-1.36 0.48,-1.75 q -2.14,-2.53 -1.36,-6.34 l 0.48,-1.17 -0.87,-1.75 0.39,-3.02 -0.78,-3.90 -1.26,-0.29 -1.75,0.78 -2.63,-0.78 -2.05,1.66 q -1.75,7.71 -3.27,15.18 -1.51,7.47 -5.41,13.91 z M 471.71,82.53 469.08,81.26 467.81,65.83 468.20,64.57 q -1.26,-9.86 -3.41,-19.23 3.41,0.78 5.17,-1.75 l 3.41,-5.17 2.14,-1.26 0.87,-4.19 -6.44,-0.97 q -5.76,-0.09 -11.62,0.97 l -2.92,-0.97 -0.87,-2.92 2.05,-0.48 2.53,0.48 1.36,-0.48 q 20.31,2.05 40.42,0.87 l 0.39,1.75 -15.91,1.75 -1.26,-0.48 -2.53,0.78 -3.90,6.44 -1.75,1.36 -2.14,4.68 q 5.66,1.26 11.71,1.90 6.05,0.63 11.13,3.17 V 53.43 q -0.87,5.17 -1.07,10.54 -0.19,5.37 -0.19,10.83 l 0.87,3.02 -1.75,0.29 -0.39,1.36 1.26,0.39 v 2.14 q -11.23,-0.48 -22.36,0 z m 21.09,-3.02 0.29,-1.66 -0.78,-3.90 0.48,-2.92 -0.48,-1.66 h -1.26 l -1.75,0.39 q -2.83,-0.19 -5.66,-0.39 -5.95,0 -11.13,1.66 -1.26,2.44 -0.78,5.85 L 472.5,79.51 Z m -0.48,-11.42 0.48,-5.17 -0.48,-1.75 q -4.78,-0.48 -9.47,-1.26 l -6.44,0.48 -1.26,-0.48 -1.75,0.78 -2.63,4.39 0.97,2.05 2.53,0.48 1.66,-0.48 2.24,0.48 4.19,-0.48 z m -0.48,-9.08 q 1.75,-3.02 1.26,-6.83 -5.07,-2.63 -11.13,-2.92 L 480.21,49.53 472.98,48.75 l -2.53,1.26 -0.48,2.14 0.78,5.56 h 6.93 l 5.17,-0.48 z M 433.92,44.06 433.43,42.79 h -1.26 l -1.75,0.29 q -8.59,-1.26 -16.30,-4.19 l -0.48,-1.26 h 2.24 q 9.86,2.53 20.60,3.80 l 9.08,-0.78 1.26,2.14 q -6.05,1.56 -12.89,1.26 z m 91.89,56.64 -2.53,-1.66 v -2.14 q 2.05,-5.56 1.75,-12.5 L 524.06,79.60 q -0.97,-7.51 0.48,-14.94 L 524.06,62.61 l 0.97,-3.90 -0.48,-1.26 q 1.75,-12.5 1.26,-25 4.58,-3.51 10.49,-4.15 5.90,-0.63 11.76,-0.92 l 12.59,2.53 Q 567.42,27.65 574.94,27.65 l 7.12,0.48 1.75,-0.48 6.73,2.24 q 1.66,20.31 1.75,40.33 l -0.97,2.14 0.97,3.02 -0.48,1.26 0.48,5.95 -0.48,1.75 0.48,1.36 -0.97,7.22 0.97,1.75 -2.14,1.75 -4.68,-0.97 q -7.61,1.75 -15.13,2.63 -17.67,1.95 -35.25,0 l -1.26,0.48 -2.92,-0.87 -4.29,0.87 z M 588.12,92.98 l 1.56,-4.68 q -1.26,-1.75 -0.78,-4.29 0.48,-10.93 1.26,-21.38 -0.87,-8.20 -1.26,-16.79 l 0.78,-4.29 Q 588.41,36.34 587.63,31.17 L 583.43,30.29 578.35,31.56 l -0.78,-1.26 h -8.10 q -4.58,1.75 -9.27,3.02 -5.76,-1.75 -11.62,-3.02 -3.90,0.87 -7.61,1.26 l -1.66,-0.39 q -6.34,0.39 -11.03,5.17 l -0.29,2.53 q 0.29,12.59 -1.36,25.29 l 0.48,1.26 -0.48,2.24 q 0.19,11.13 0.48,22.36 0.87,2.14 1.66,4.19 9.27,3.02 20.11,3.02 l 14.35,-1.26 5.85,0.48 Q 578.84,95.23 588.12,92.98 Z M 550.23,82.34 547.69,80.09 q 0.87,-6.93 1.17,-12.89 L 548.57,65.93 q 4.98,-4.29 12.10,-3.32 l 0.48,-3.90 -1.75,-5.56 -12.59,-1.36 -0.39,-3.02 2.14,-0.29 q 4.98,1.56 10.83,1.26 1.26,-2.24 0.78,-5.17 l -0.39,-1.26 0.87,-5.27 2.05,-0.39 1.36,4.39 -0.48,7.71 q 5.46,1.26 11.03,1.66 v 1.75 l -3.90,0.78 -4.58,-1.26 -2.05,1.75 -0.48,6.93 q 3.41,2.05 7.12,2.83 0.78,8.39 0.48,16.89 L 568.59,82.34 q -4.98,-1.75 -10.54,-1.75 -4.00,0.48 -7.81,1.75 z m 17.18,-3.51 q 1.17,-6.44 0.87,-13.37 l -1.75,-0.39 -2.44,1.36 -2.14,-0.48 -1.75,0.78 -5.27,-0.78 -2.63,0.48 -1.26,8.00 1.75,3.90 z"/></g></defs></svg>
+<a class="skip" href="#main">本文へ</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="header-brand is-hidden" href="/" aria-label="株式会社頑固">
+<svg class="wordmark wordmark-header" aria-hidden="true" focusable="false" viewBox="4.88 17.16 589.45 101.27"><use href="#ganko-mark"/></svg>
+</a>
+<nav class="header-nav" aria-label="目次">
+<details class="toc">
+<summary><span class="toc-label">目次</span><svg class="toc-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path class="tl tl1" d="M7.5 9.5h9"/><path class="tl tl2" d="M7.5 12h9"/><path class="tl tl3" d="M7.5 14.5h9"/></svg></summary>
+<div class="toc-panel">
+<ul>
+<li><a href="#for-ai"><span class="toc-num" aria-hidden="true">一</span><span class="toc-t">私たちは、AIに賛成です</span></a></li>
+<li><a href="#where"><span class="toc-num" aria-hidden="true">二</span><span class="toc-t">AIは、実際にはどこにいるのか</span></a></li>
+<li><a href="#what-happens"><span class="toc-num" aria-hidden="true">三</span><span class="toc-t">話したことは、どうなるのか</span></a></li>
+<li><a href="#who-reads"><span class="toc-num" aria-hidden="true">四</span><span class="toc-t">ほかに、誰が読めるのか</span></a></li>
+<li><a href="#nothing-to-hide"><span class="toc-num" aria-hidden="true">五</span><span class="toc-t">「でも、隠すことなんてない」</span></a></li>
+<li><a href="#business"><span class="toc-num" aria-hidden="true">六</span><span class="toc-t">事業をしているなら、それはあなただけの情報ではありません</span></a></li>
+<li><a href="#japan"><span class="toc-num" aria-hidden="true">七</span><span class="toc-t">日本は、もうこのことを分かっている</span></a></li>
+<li><a href="#attacks"><span class="toc-num" aria-hidden="true">八</span><span class="toc-t">日本の企業は、すでに攻撃を受けています</span></a></li>
+<li><a href="#changes"><span class="toc-num" aria-hidden="true">九</span><span class="toc-t">オフラインAIで、何が変わるのか</span></a></li>
+<li><a href="#paper"><span class="toc-num" aria-hidden="true">十</span><span class="toc-t">紙はアップロードされない。オフラインAIも同じです。</span></a></li>
+<li><a href="#rent-or-build"><span class="toc-num" aria-hidden="true">十一</span><span class="toc-t">借りるか、つくるか</span></a></li>
+<li><a href="#how-good"><span class="toc-num" aria-hidden="true">十二</span><span class="toc-t">実際、どれくらい使えるのか</span></a></li>
+<li><a href="#real-life"><span class="toc-num" aria-hidden="true">十三</span><span class="toc-t">実際の暮らしでは、こうなります</span></a></li>
+<li><a href="#shigyo"><span class="toc-num" aria-hidden="true">十四</span><span class="toc-t">士業の方へ</span></a></li>
+<li><a href="#other-work"><span class="toc-num" aria-hidden="true">十五</span><span class="toc-t">大切なものを扱う、ほかのお仕事</span></a></li>
+<li><a href="#personal"><span class="toc-num" aria-hidden="true">十六</span><span class="toc-t">そして、あなた個人のために</span></a></li>
+<li><a href="#how-we-work"><span class="toc-num" aria-hidden="true">十七</span><span class="toc-t">進め方</span></a></li>
+<li><a href="#why"><span class="toc-num" aria-hidden="true">十八</span><span class="toc-t">このことを始めた理由</span></a></li>
+<li><a href="#library"><span class="toc-num" aria-hidden="true">十九</span><span class="toc-t">ライブラリー</span></a></li>
+<li><a href="#words"><span class="toc-num" aria-hidden="true">二十</span><span class="toc-t">知っておきたい言葉</span></a></li>
+<li><a href="#choice"><span class="toc-num" aria-hidden="true">二十一</span><span class="toc-t">選ぶのは、あなたです</span></a></li>
+<li><a href="#contact"><span class="toc-num" aria-hidden="true">二十二</span><span class="toc-t">お話ししましょう</span></a></li>
+</ul>
+</div>
+</details>
+<a class="lang-link" href="/en/" data-alt="/en/">English</a>
+<a class="consult-link" href="#contact">相談する<svg class="lead-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path class="lead-arrow" d="M7.5 12h8 M12.5 8.5 L16 12 L12.5 15.5"/></svg></a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section id="opening" class="stop stop-opening act-1 act-first">
+<div class="col">
 
-  <main>
-    <div class="wrap">
-      <span class="status">準備中 / COMING SOON</span>
-      <!-- PLACEHOLDER: replace with the company's business description (JA + EN) -->
-      <p class="lead">新サービスの準備を進めております。どうぞお楽しみに。<br>
-      <span lang="en">We are preparing a new service. Please stay tuned.</span></p>
-      <!-- PLACEHOLDER: optional address / map / services list goes here -->
 
-      <div class="contact">
-        <h2>お問い合わせ / CONTACT</h2>
-        <ul>
-          <li><span class="label">E-mail</span><a href="mailto:david@gann.co.jp">david@gann.co.jp</a></li>
-          <li><span class="label">Tel</span><a href="tel:+81267486365">0267-48-6365</a></li>
-        </ul>
-      </div>
-    </div>
-  </main>
 
-  <footer>
-    <div class="wrap">© 2026 株式会社頑固 / gann.co.jp</div>
-  </footer>
+<div class="opening">
+<svg class="wordmark wordmark-opening" aria-hidden="true" focusable="false" viewBox="4.88 17.16 589.45 101.27"><use href="#ganko-mark"/></svg>
+<p class="tagline">digital independence</p>
+<h1 class="slogan">データを手放さない<span class="tight">、</span><br>自分の<span class="tc">AI</span></h1>
+<p class="opening-intro">自分のAI。あなたのデータは、あなたの手から離れません。</p>
+<span class="scroll-cue" aria-hidden="true"><svg viewBox="0 0 14 36"><path d="M4.6 1.2 C4.6 0.4 9.4 0.4 9.4 1.2 C9.3 9 9.1 17 8.9 24 C8.7 29 8.2 33 7.7 35.2 C7.3 33 6.6 29 6.1 24 C5.7 17 5.1 9 4.6 1.2 Z" fill="currentColor"/></svg></span>
+</div>
+</div>
+</section>
+<section id="for-ai" class="stop act-1 act-last stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="for-ai" style="--ink-img:url(/assets/ink/for-ai.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="一">一</span>
+<p class="kicker" aria-hidden="true">We're for AI</p>
+<h2>私たちは<span class="tight">、</span>AIに賛成です</h2>
+<p>最初にはっきりお伝えします。私たちは、AIに賛成です。</p>
+<p>AIは、長い書類を読んで、大事なことを三行で教えてくれます。先延ばしにしていた手紙を、きちんとした丁寧な日本語で下書きしてくれます。翻訳もメモ取りもしてくれますし、忘れていたことを思い出させ、手遅れになる前に知らせてくれます。上手に使えば、毎週何時間もの時間が戻ってきます。</p>
+<p>しかも、キーボードを打つ必要はありません。話しかければ、AIは声で答えてくれます。メールも書類も、AIの答えも、読み上げてくれます。AIが生み出す時間の多くは、まさにここから来ています。読む・打つ代わりに、話す・聞く。歩きながら、料理をしながら、手がふさがっているときでも、机の画面の前に座らずにAIと仕事ができます。文字を打つのが苦手な方にとって、これはとても大きなことです。</p>
+<p>ですから、私たちが大切にしている問いは「AIを使うべきかどうか」ではありません。使うべきです。問題は、そのAIがどこにいて、<span class="emphasis">誰が鍵を持っているか</span>です。その答えのために、ほとんど誰も説明してくれないことから始めましょう。</p>
+</div>
+</section>
+<div class="act-boundary b-calm" aria-hidden="true" style="--b-from:#FBFAF6;--b-to:#F2EFE7;--b-art-op:0.22"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-road.webp" alt=""></div><section id="where" class="stop act-2 act-first stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="where" style="--ink-img:url(/assets/ink/where.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="二">二</span>
+<p class="kicker" aria-hidden="true">Where does AI actually live?</p>
+<h2>AIは<span class="tight">、</span>実際にはどこにいるのか</h2>
+<p>ChatGPTやGemini、Claudeを使うとき、AIはあなたのスマートフォンやパソコンの中にはいません。あなたの端末は、ただの「窓」です。あなたが話したり打ったりした言葉は、インターネットを通って、データセンターと呼ばれるコンピューターだらけの建物へ届きます。その建物は会社のもので、多くはアメリカにあります。考えるのは向こうのコンピューターで、答えだけが送り返されてきます。「クラウド」とは、「<span class="emphasis">他人のコンピューター</span>」をやさしく言い換えた名前です。</p>
+<p>AIの頭脳は、モデルと呼ばれる、とても大きな一つのファイルです。膨大な量の文章をコンピューターに読ませ、言葉のパターンを覚えさせることで、読む・書く・要約する・翻訳する・考えることができるようになります。いったん出来上がれば、モデルはただのファイルです。動画ファイルに再生ソフトが要るように、モデルにも動かすためのソフトと、それを載せられるだけの力を持ったコンピューターが要ります。</p>
+<p>そして、ほとんどの人が聞いたことのない話があります。Google、Meta、アリババ、フランスのMistral、さらにはOpenAIまで、いくつもの会社が自社のモデルの一部を、誰でも無料でダウンロードできるように公開しています。これをオープンモデルと呼びます。ファイルを一度ダウンロードして、自宅や事務所のコンピューターで動かせば、インターネットの線を抜いても動き続けます。クラウドのAIと同じ種類の頭脳が、向こうの建物ではなく、あなたの建物に住むのです。「ローカルAI」や「オンプレミスAI」という言葉を聞くこともあるでしょう。どれも、考える作業が自分の持っている機械の上で行われる、という意味です。</p>
+<figure class="two-chat two-chat-painted" id="two-chat" data-loop="24"><div class="two-chat-panels"><div class="panel panel-cloud"><div class="tc-stage"><div class="tc-ink tc-monitor" style="--ink-img:url(/assets/ink/tc-monitor.webp);left:1.50%;top:1.11%;width:59.00%;height:57.78%"></div><div class="tc-ink tc-house" style="--ink-img:url(/assets/ink/tc-house.webp);left:2.50%;top:65.56%;width:47.50%;height:31.94%"></div><div class="tc-ink tc-dc" style="--ink-img:url(/assets/ink/tc-dc.webp);left:64.50%;top:59.44%;width:34.00%;height:34.44%"></div><span class="tc-dc-label" style="left:64.50%;width:34.00%">データセンター</span><svg class="tc-svg" viewBox="0 0 400 360" aria-hidden="true" focusable="false"><defs><mask id="tc-mask-cloud" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="360"><path d="M124 216 C 122 244, 118 266, 116 290 C 160 210, 250 200, 302 266" pathLength="1" fill="none" stroke="#fff" stroke-width="10" stroke-dasharray="1 1" stroke-dashoffset="1"><animate class="tc-clock" attributeName="stroke-dashoffset" dur="24s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.25;0.37;0.97;1"/></path></mask></defs><path class="tc-route" d="M124 216 C 122 244, 118 266, 116 290 C 160 210, 250 200, 302 266" mask="url(#tc-mask-cloud)"/><g class="tc-kept" transform="translate(360 286)"><g transform="translate(-4 10) rotate(-8)" class="kept-old"><g class="slip"><rect x="-9" y="-6.5" width="18" height="13" rx="1.2"/><path d="M-5.5 -2 H5.5 M-5.5 1.5 H3"/></g></g><g transform="translate(5 6) rotate(6)" class="kept-old"><g class="slip"><rect x="-9" y="-6.5" width="18" height="13" rx="1.2"/><path d="M-5.5 -2 H5.5 M-5.5 1.5 H3"/></g></g><g class="kept-new" opacity="0"><g class="slip"><rect x="-9" y="-6.5" width="18" height="13" rx="1.2"/><path d="M-5.5 -2 H5.5 M-5.5 1.5 H3"/></g><animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.37;0.37;0.97;1"/></g></g><g class="tc-go" opacity="0"><g class="slip"><rect x="-9" y="-6.5" width="18" height="13" rx="1.2"/><path d="M-5.5 -2 H5.5 M-5.5 1.5 H3"/></g><animateMotion dur="24s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.25;0.37;1" path="M124 216 C 122 244, 118 266, 116 290 C 160 210, 250 200, 302 266"/><animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.25;0.37"/></g><circle class="tc-think" cx="302" cy="258" r="5" opacity="0"><animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;0.9;0.9;0;0" keyTimes="0;0.37;0.37;0.42;0.42;1" calcMode="discrete"/><animate attributeName="r" dur="24s" repeatCount="indefinite" values="3;3;7;3;3" keyTimes="0;0.37;0.395;0.42;1"/></circle><circle class="tc-back" r="4.5" opacity="0"><animateMotion dur="24s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.42;0.5;1" path="M302 266 C 250 200, 160 210, 116 290 C 118 266, 122 244, 124 216"/><animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.42;0.5"/></circle></svg><div class="tc-screen" style="left:5.92%;top:6.31%;width:50.15%;height:34.67%" data-type="0.02" data-send="0.15" data-go="0.25" data-answer="0.5" data-end="0.88"><div class="tc-feed"><p class="tc-msg tc-you">独立を考えています。今のお客さんに声をかけても、法律的に大丈夫ですか？</p><p class="tc-msg tc-ai"><span class="tc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="tc-answer" data-text="雇用契約や就業規則の内容によって変わります。まず確認したいのは、退職後にお客さんへの勧誘や競業を禁じる条項があるかどうか、そしてその期間です。
+
+ほかにも、次の点が関わってきます。
+1. そのお客さんが、あなた個人についたのか、会社についたのか。
+2. 今の職場の顧客リストやファイルを使うことになるか。
+3. 退職をいつ、どのように会社へ伝えるか。
+
+声をかける前に、弁護士や社労士に条文を読んでもらうと安心です。よければ、該当する条項をここに貼り付けてください。一般的にどういう意味になるのか、順に説明します。">雇用契約や就業規則の内容によって変わります。まず確認したいのは、退職後にお客さんへの勧誘や競業を禁じる条項があるかどうか、そしてその期間です。
+
+ほかにも、次の点が関わってきます。
+1. そのお客さんが、あなた個人についたのか、会社についたのか。
+2. 今の職場の顧客リストやファイルを使うことになるか。
+3. 退職をいつ、どのように会社へ伝えるか。
+
+声をかける前に、弁護士や社労士に条文を読んでもらうと安心です。よければ、該当する条項をここに貼り付けてください。一般的にどういう意味になるのか、順に説明します。</span></p></div><p class="tc-input" aria-hidden="true"><span class="tc-typed" data-text="独立を考えています。今のお客さんに声をかけても、法律的に大丈夫ですか？"></span></p></div></div><p class="panel-label">クラウドAI</p><p class="panel-caption">あなたの仕事についての質問は家を出て、多くはアメリカにある会社のコンピューターに保存されます。社員が読むことも、裁判所が提出を命じることも、情報漏えいで流出することもあります。</p></div><div class="panel panel-offline"><div class="tc-stage"><div class="tc-ink tc-monitor" style="--ink-img:url(/assets/ink/tc-monitor.webp);left:1.50%;top:1.11%;width:59.00%;height:57.78%"></div><div class="tc-ink tc-home" style="--ink-img:url(/assets/ink/tc-home.webp);left:37.50%;top:58.89%;width:59.00%;height:39.17%"></div><svg class="tc-svg" viewBox="0 0 400 360" aria-hidden="true" focusable="false"><defs><mask id="tc-mask-offline" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="360"><path d="M124 216 C 140 262, 200 300, 270 292" pathLength="1" fill="none" stroke="#fff" stroke-width="10" stroke-dasharray="1 1" stroke-dashoffset="1"><animate class="tc-clock" attributeName="stroke-dashoffset" dur="24s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.25;0.29;0.97;1"/></path></mask></defs><path class="tc-route" d="M124 216 C 140 262, 200 300, 270 292" mask="url(#tc-mask-offline)"/><g class="tc-go" opacity="0"><g class="slip"><rect x="-9" y="-6.5" width="18" height="13" rx="1.2"/><path d="M-5.5 -2 H5.5 M-5.5 1.5 H3"/></g><animateMotion dur="24s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.25;0.29;1" path="M124 216 C 140 262, 200 300, 270 292"/><animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.25;0.29"/></g><circle class="tc-think" cx="272" cy="290" r="5" opacity="0"><animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;0.9;0.9;0;0" keyTimes="0;0.29;0.29;0.31;0.31;1" calcMode="discrete"/><animate attributeName="r" dur="24s" repeatCount="indefinite" values="3;3;7;3;3" keyTimes="0;0.29;0.300;0.31;1"/></circle><circle class="tc-back" r="4.5" opacity="0"><animateMotion dur="24s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.31;0.35;1" path="M270 292 C 200 300, 140 262, 124 216"/><animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.31;0.35"/></circle></svg><div class="tc-screen" style="left:5.92%;top:6.31%;width:50.15%;height:34.67%" data-type="0.02" data-send="0.15" data-go="0.25" data-answer="0.35" data-end="0.78"><div class="tc-feed"><p class="tc-msg tc-you">独立を考えています。今のお客さんに声をかけても、法律的に大丈夫ですか？</p><p class="tc-msg tc-ai"><span class="tc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="tc-answer" data-text="雇用契約や就業規則の内容によって変わります。まず確認したいのは、退職後にお客さんへの勧誘や競業を禁じる条項があるかどうか、そしてその期間です。
+
+ほかにも、次の点が関わってきます。
+1. そのお客さんが、あなた個人についたのか、会社についたのか。
+2. 今の職場の顧客リストやファイルを使うことになるか。
+3. 退職をいつ、どのように会社へ伝えるか。
+
+声をかける前に、弁護士や社労士に条文を読んでもらうと安心です。よければ、該当する条項をここに貼り付けてください。一般的にどういう意味になるのか、順に説明します。">雇用契約や就業規則の内容によって変わります。まず確認したいのは、退職後にお客さんへの勧誘や競業を禁じる条項があるかどうか、そしてその期間です。
+
+ほかにも、次の点が関わってきます。
+1. そのお客さんが、あなた個人についたのか、会社についたのか。
+2. 今の職場の顧客リストやファイルを使うことになるか。
+3. 退職をいつ、どのように会社へ伝えるか。
+
+声をかける前に、弁護士や社労士に条文を読んでもらうと安心です。よければ、該当する条項をここに貼り付けてください。一般的にどういう意味になるのか、順に説明します。</span></p></div><p class="tc-input" aria-hidden="true"><span class="tc-typed" data-text="独立を考えています。今のお客さんに声をかけても、法律的に大丈夫ですか？"></span></p></div><span class="tc-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 12.5 C6.5 14.5 8.5 17 10 18.5 C13 13 16.5 8 20 4.5"/></svg></span></div><p class="panel-label">オフラインAI</p><p class="panel-caption">家の中のコンピューターが答えます。何も外に出ません。</p></div></div></figure>
+<blockquote class="pull-quote">違いを一言でいえば<span class="tight">、</span>こうです<span class="tight">。</span>クラウドAIでは<span class="tight">、</span>あなたの言葉がAIのところへ行く<span class="tight">。</span>オフラインAIでは<span class="tight">、</span>AIがあなたの言葉のところへ来る<span class="pk-r">。</span></blockquote>
+<p>では、言葉がどちらへ向かうかが、なぜ大切なのでしょうか。</p>
+</div>
+</section>
+<section id="what-happens" class="stop act-2 act-last stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="what-happens" style="--ink-img:url(/assets/ink/what-happens.webp);--red-img:url(/assets/ink/what-happens-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="三">三</span>
+<p class="kicker" aria-hidden="true">What happens to what you tell it</p>
+<h2>話したことは<span class="tight">、</span>どうなるのか</h2>
+<p>私たちは、信頼できる友人に話すようにAIに話しかけます。仕事のこと、お金のこと、悩みごと、知らなくて知りたいこと。そのひと言ひと言が、<span class="emphasis">あなたの手の届かない場所に保存されています</span>。</p>
+<p>AIとの会話は、画面を閉じれば消えると思っている方が多いのですが、たいていは消えません。会社や契約プランによって違いますが、</p>
+<ul><li>会話は履歴として、会社のサーバーに保存されます。</li><li>設定を探してオフにしない限り、会話を次のAIの学習に使うサービスもあります。</li><li>品質や安全の確認のために、社員が会話の一部を読むことがあると説明している会社もあります。</li><li>チャットを削除しても、画面から消えるだけで、会社はしばらく控えを保管することがあり、裁判所が保管を命じることもあります。</li></ul>
+<aside class="box">
+<p>2025年には、人々がリンクで共有したChatGPTの会話が数千件、Googleの検索結果に表示され、誰でも読める状態になりました。共有機能が取り下げられるまで続きました。誰かがハッキングしたわけではありません。小さな設定ひとつと検索エンジンだけで、そうなったのです。</p>
+</aside>
+</div>
+</section>
+<div class="act-boundary b-dark" aria-hidden="true" style="--b-from:#F2EFE7;--b-to:#1a1a1a;--b-art-op:0.12"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-storm.webp" alt=""></div><section id="who-reads" class="stop act-3 act-first sumi stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="who-reads" style="--ink-img:url(/assets/ink/who-reads.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="四">四</span>
+<p class="kicker" aria-hidden="true">Who else can read it</p>
+<h2>ほかに<span class="tight">、</span>誰が読めるのか</h2>
+<p>ほとんど誰も知らない話です。そして、このページでいちばん大切なことかもしれません。</p>
+<p>警察や裁判所、政府機関がある人物の情報を必要とするとき、その情報を持っている会社に対して、提出を法的に求めることができます。これが提出命令（英語でサブピーナ）です。大手IT企業はこうした請求を年に何万件も受けていて、その件数を「透明性レポート」として公表しています。</p>
+<p>請求がどこに届くかに注目してください。あなたではありません。会社です。あなたのメールや検索履歴、AIとの会話を会社が持っていれば、命令を受け取るのも、それを渡すのも会社です。情報を渡された本人は知らされないことが多く、知らされても後からです。場合によっては、会社が本人に知らせることを禁じられることさえあります。</p>
+<p>事件とまったく関係のない人にまで及ぶこともあります。2025年、アメリカの裁判所は、ChatGPTを運営するOpenAIに対し、利用者の会話を、削除されたものも含めて保存するよう命じました。その利用者たちとは関係のない、著作権をめぐる裁判の一環としてです。何百万人もの「削除した」はずの会話が、他人の争いのために残されたのです。</p>
+<p>これは陰謀ではなく、ごく普通の法的な手続きです。ポイントは、会社に預けたものは何でもその手続きの対象になり得て、それがいつなのか、<span class="emphasis">あなたには口を出せない</span>ということです。</p>
+<p>ほとんどの場合、それが問題になることはありません。けれども問題になったときには、記録はもう存在しています。訴訟、身に覚えのない疑い、あなたを傷つけようとする誰か、政府と新しい契約を結んだ会社。検索履歴は、前後の事情なしに読まれることがあります。正直な質問が、まったく違うものに見せられることもあります。デジタルの情報は、もはや開かれた市場になっていて、その情報に書かれている本人が、最後まで何も言えないことが多いのです。</p>
+<p>では、逆を想像してみてください。あなたの情報が、自宅や事務所にある機械に置かれていたら。命令を送る先の会社は存在しません。情報が欲しい人は、あなたのところへ来るしかありません。あなたはそれを知ることができます。自分の弁護士とともに、自分のペースで対応できます。</p>
+<blockquote class="pull-quote">あなたのデータを持つ者が<span class="tight">、</span>あなたの物語の鍵を握ります<span class="tight">。</span>正直な質問が<span class="tight">、</span>証拠に変えられてはいけません<span class="pk-r">。</span></blockquote>
+</div>
+</section>
+<section id="nothing-to-hide" class="stop act-3 sumi stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="nothing-to-hide" style="--ink-img:url(/assets/ink/nothing-to-hide.webp);--red-img:url(/assets/ink/nothing-to-hide-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="五">五</span>
+<p class="kicker" aria-hidden="true">"But I have nothing to hide."</p>
+<h2><span class="pk-l">「</span>でも<span class="tight">、</span>隠すことなんてない<span class="pk-r">」</span></h2>
+<p>たいていの人が最初にそう言います。もっともな気持ちです。答えは「あなたが悪いことをしている」ではありません。こういうことです。</p>
+<ul><li><span class="emphasis">文脈は失われます</span>。税金のルールについての質問は、台所のテーブルで聞いたときと法廷で読まれたときとでは、違って聞こえます。</li><li>小さなかけらは積み重なります。検索、買い物、居場所、会話が組み合わさって、あなたが同意したこともない、しかも正確とは限らない「あなた像」ができあがります。</li><li>データはその時を越えて残ります。今日は何でもないことが、十年後、法律が変わり、会社の持ち主が変わり、政府が変わったときに、意味を持つかもしれません。</li><li>相手は政府だけではありません。会社が侵入されれば、同じ記録が犯罪者の手に渡ります。</li><li>あなただけの話でもありません。あなたのメッセージには、家族や、お客様や、友人の情報も入っています。</li></ul>
+<blockquote class="pull-quote">プライバシーは<span class="tight">、</span>秘密主義ではありません<span class="tight">。</span>夜にカーテンを閉めるのは<span class="tight">、</span>悪いことをしているからではなく<span class="tight">、</span>家があなたのものだからです<span class="tight">。</span>データも同じです<span class="pk-r">。</span></blockquote>
+</div>
+</section>
+<div class="act-boundary b-quiet" aria-hidden="true" style="--b-from:#1a1a1a;--b-to:#211e19;--b-art-op:0.1"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-moon.webp" alt=""></div><section id="business" class="stop act-3 sumi sumi-warm stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="business" style="--ink-img:url(/assets/ink/business.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="六">六</span>
+<p class="kicker" aria-hidden="true">And if you run a business, it isn't only your information</p>
+<h2>事業をしているなら<span class="tight">、</span>それはあなただけの情報ではありません</h2>
+<p>事業者の場合、AIに打ち込まれる情報は、多くが経営者自身の情報ではなく、お客様の情報です。顧客の名前、契約書、病気のこと、お金の記録、設計図、まだ出願していない特許の計画。</p>
+<p>2023年、世界的な大手電機メーカーのエンジニアが、修正を手伝ってもらおうと、機密のソースコードをChatGPTに貼り付けました。会社はその後まもなく、社員によるクラウドAIの利用を制限しました。こうする社員は不注意なのではなく、早く仕事を片づけようとしているだけです。経営者が、社員がどのAIを使っているのか知らないことも少なくありません。これは「シャドーAI」と呼ばれることもあります。</p>
+<p>クラウドの会社が悪者だというわけではありません。多くは、業務データを学習に使わないと約束しています。けれども、<span class="emphasis">情報が建物を出た瞬間から</span>、その扱いのルールは他人が書き、いつでも変えることができ、他国で運用されるのです。</p>
+</div>
+</section>
+<section id="japan" class="stop act-3 sumi sumi-warm stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="japan" style="--ink-img:url(/assets/ink/japan.webp);--red-img:url(/assets/ink/japan-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="七">七</span>
+<p class="kicker" aria-hidden="true">Japan already understands this</p>
+<h2>日本は<span class="tight">、</span>もうこのことを分かっている</h2>
+<p>日本は昔から、個人の情報をとても大切に扱ってきました。戸籍、住民票、犯罪歴、医療や保険の記録は、もともと別々に管理され、本人の同意があって初めてつなげられます。その「断る権利」は世界的にも珍しく、守る価値のあるものです。</p>
+<p>マイナンバーを思い浮かべてください。日本に住む人には12桁のマイナンバーが割り当てられ、税、社会保障、災害対応に使われます。プラスチックのマイナンバーカードは、それとは別のものです。健康保険証や公金受取口座など、ほかの記録をひもづけるかどうかは、あなた自身の選択です。多くの人はこれをデータの問題だとは考えていませんが、AIとまったく同じ問いです。あなたについての情報を<span class="emphasis">誰がつなぎ合わせるのか</span>、そしてあなたは「はい」と言ったのか。</p>
+<p>日本の個人情報保護法は、顧客の情報を持つ事業者に、いくつかの義務を課しています。決めた目的の範囲で使うこと、安全に管理すること、ほかの会社に渡すときはルールに従うこと、渡す先が海外ならルールはさらに厳しくなること。2023年には、個人情報保護委員会が生成AIについて注意喚起を出し、事業者に対して、どんな個人情報をサービスに入力するのかよく考えるよう呼びかけました。事業者がお客様の情報をクラウドAIに打ち込むと、その情報は外部の会社へ、それも多くの場合は海外へ渡ります。オフラインAIなら情報は事務所から出ないので、そもそもこの問題が起きません。</p>
+<p>弁護士、税理士、司法書士、医師など、日本の多くの専門職には、これに加えて法律上の守秘義務があります。こうした方々にとって、お客様の情報がどこへ行くかは好みの問題ではなく、仕事そのものの一部です。</p>
+<p>そして情報には、それが置かれている場所の法律がついて回ります。主要なAIサービスの多くはアメリカの会社です。アメリカのCLOUD法という法律は、アメリカの当局が、米国企業の管理するデータを、たとえ別の国に保管されていても提出させることを認めています。つまり、日本の事業者のデータでも、米国のAI企業が持っていれば、アメリカの法的手続きの対象になり得るのです。</p>
+<p>それなのにAIは、ほかのすべてと同じ開けっぱなしの管を通ってやって来ています。そして、ほとんどの人も事業者も、自分のデータがどこへ行くのかを見ていません。</p>
+<blockquote class="pull-quote">断る権利は<span class="tight">、</span>日本の仕組みに組み込まれています<span class="tight">。</span>AIがそれを<span class="tight">、</span>そっと奪ってはいけません<span class="pk-r">。</span></blockquote>
+</div>
+</section>
+<section id="attacks" class="stop act-3 act-last sumi sumi-warm stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="attacks" style="--ink-img:url(/assets/ink/attacks.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="八">八</span>
+<p class="kicker" aria-hidden="true">Japanese companies are already under attack</p>
+<h2>日本の企業は<span class="tight">、</span>すでに攻撃を受けています</h2>
+<p>今年だけでも、日本の企業へのサイバー攻撃は何百件も起きていて、その数は急速に増えています。私たちは、何十社もの大手企業から直接そう聞いています。それが何を意味するかを理解すると、衝撃的で、不安になる話です。</p>
+<p>その多くはランサムウェアです。犯罪者が侵入して会社のファイルを使えなくし、元に戻す代わりにお金を要求し、盗んだ情報を公開すると脅すことも多いのです。ニュースで見た事件を覚えている方もいるでしょう。</p>
+<ul class="dated">
+<li><span class="dated-year">2022年</span><span class="dated-text">大阪の大きな病院が、救急や通常の手術を何週間も止めざるを得なくなりました。</span></li>
+<li><span class="dated-year">2023年</span><span class="dated-text">名古屋港のコンテナターミナルが、数日間止まりました。</span></li>
+<li><span class="dated-year">2024年</span><span class="dated-text">ニコニコを運営するKADOKAWAで、サービスが約二か月止まり、個人情報が流出しました。</span></li>
+<li><span class="dated-year">2025年</span><span class="dated-text">アサヒグループのビールの生産と出荷が止まり、事務用品のアスクルではネット注文が止まりました。</span></li>
+</ul>
+<p>これらはIT部門を持つ大きな組織です。小さな事務所も狙われていて、たいていは<span class="emphasis">守りがはるかに手薄です</span>。</p>
+</div>
+</section>
+<div class="act-boundary b-calm-tall" aria-hidden="true" style="--b-from:#211e19;--b-to:#F2EFE7;--b-art-op:0.3"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-mountains.webp" alt=""></div><section id="changes" class="stop act-4 act-first stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="changes" style="--ink-img:url(/assets/ink/changes.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="九">九</span>
+<p class="kicker" aria-hidden="true">What offline AI changes</p>
+<h2>オフラインAIで<span class="tight">、</span>何が変わるのか</h2>
+<p>では、オフラインAIはこうしたこととどう関係するのでしょうか。すべてです。ここまでお話ししてきたことは、結局ひとつの事実に行き着きます。あなたの情報が、<span class="emphasis">あなたのもとではない場所にある</span>、ということです。オフラインAIは、その事実を変えます。</p>
+<p>あなたの言葉は、家にとどまります。オフラインAIに質問しても、その質問は部屋の外に出ません。会社のサーバーに会話の履歴は残りません。会社のサーバーがないからです。他人のAIの学習のために保管されるものもありません。どこかの社員が、あなたの話した内容を抜き取って読むこともありません。削除すれば、本当に消えます。ただ一つの控えは、あなたのものだったからです。</p>
+<p>命令を送る先がありません。あなたとAIの会話を求める提出命令は、それを持つIT企業に届くことはありません。持っているIT企業がないからです。あなたの情報が欲しい人は、あなたのところへ来るしかありません。</p>
+<p>適用される法律は、あなたの国の法律です。あなたの情報は日本に、あなたの建物の中に、日本の法律のもとにとどまります。アメリカの裁判も、外国政府の請求も、会社の新しい利用規約も、あなたの机の上の機械には届きません。</p>
+<p>お客様の情報は、約束した場所にとどまります。事業者にとって、AIについていちばん難しい問い、「このお客様の情報をここに入れても大丈夫だろうか」が、そもそもなくなります。情報は事務所から出ないので、誰にも渡されません。</p>
+<p>破られる扉が少なくなります。クラウドのサービスをひとつ使うたびに、あなたの情報の控えが別の建物にもうひとつでき、侵入されうるアカウントがもうひとつ増えます。サービス提供者が侵害されれば、そこを信頼していた全員が一度に危険にさらされます。オフラインのシステムなら、あなたの情報も、AIがそこから学んだことも、すべて自分の壁の内側にとどまります。控えが少なく、置き場所が少なければ、守るべき扉も少なくなります。</p>
+<p>そして、取り決めを勝手に変えられることもありません。クラウドのサービスは、値上げも、ルールの変更も、利用量の制限も、頼りにしていた機能の廃止もできます。自分で持っている機械は、あなたが設定したとおりに、あなたが望むかぎり動き続けます。</p>
+<div class="compare-wrap">
+<table class="compare">
+<thead><tr><th scope="col" class="compare-head compare-head-cloud"><svg class="compare-mark compare-key key-x" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5 L9.5 9.5 M9.5 2.5 L2.5 9.5"/></svg>クラウドAI</th><th scope="col" class="compare-head compare-head-offline"><svg class="compare-mark compare-key key-o" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L4.8 9.3 L10 2.7"/></svg>オフラインAI</th></tr></thead>
+<tbody>
+<tr><td class="compare-cloud"><span class="compare-label">クラウドAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-x" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5 L9.5 9.5 M9.5 2.5 L2.5 9.5"/></svg></span><span class="compare-text">会話は会社のサーバーに保存される</span></span></td><td class="compare-offline"><span class="compare-label">オフラインAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-o" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L4.8 9.3 L10 2.7"/></svg></span><span class="compare-text">あなたの言葉は、家にとどまります。</span></span></td></tr>
+<tr><td class="compare-cloud"><span class="compare-label">クラウドAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-x" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5 L9.5 9.5 M9.5 2.5 L2.5 9.5"/></svg></span><span class="compare-text">命令は、あなたではなく会社に届く</span></span></td><td class="compare-offline"><span class="compare-label">オフラインAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-o" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L4.8 9.3 L10 2.7"/></svg></span><span class="compare-text">命令を送る先がありません。</span></span></td></tr>
+<tr><td class="compare-cloud"><span class="compare-label">クラウドAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-x" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5 L9.5 9.5 M9.5 2.5 L2.5 9.5"/></svg></span><span class="compare-text">海外の法律が届く（米国のCLOUD法など）</span></span></td><td class="compare-offline"><span class="compare-label">オフラインAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-o" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L4.8 9.3 L10 2.7"/></svg></span><span class="compare-text">適用される法律は、あなたの国の法律です。</span></span></td></tr>
+<tr><td class="compare-cloud"><span class="compare-label">クラウドAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-x" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5 L9.5 9.5 M9.5 2.5 L2.5 9.5"/></svg></span><span class="compare-text">お客様の情報が社外に出る</span></span></td><td class="compare-offline"><span class="compare-label">オフラインAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-o" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L4.8 9.3 L10 2.7"/></svg></span><span class="compare-text">お客様の情報は、約束した場所にとどまります。</span></span></td></tr>
+<tr><td class="compare-cloud"><span class="compare-label">クラウドAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-x" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5 L9.5 9.5 M9.5 2.5 L2.5 9.5"/></svg></span><span class="compare-text">侵害されれば、預けた全員が巻き込まれる</span></span></td><td class="compare-offline"><span class="compare-label">オフラインAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-o" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L4.8 9.3 L10 2.7"/></svg></span><span class="compare-text">破られる扉が少なくなります。</span></span></td></tr>
+<tr><td class="compare-cloud"><span class="compare-label">クラウドAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-x" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5 L9.5 9.5 M9.5 2.5 L2.5 9.5"/></svg></span><span class="compare-text">料金も規約も、相手が変えられる</span></span></td><td class="compare-offline"><span class="compare-label">オフラインAI</span><span class="compare-row"><span class="compare-keycell"><svg class="compare-mark mark-o" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 L4.8 9.3 L10 2.7"/></svg></span><span class="compare-text">そして、取り決めを勝手に変えられることもありません。</span></span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="statement">それが<span class="tight">、</span>デジタルの自立の意味です<span class="tight">。</span>隠れることではありません<span class="tight">。</span>道具をあきらめることでもありません<span class="tight">。</span>ただ<span class="tight">、</span>鍵を自分で持っておくことです<span class="pk-r">。</span></p>
+</div>
+</section>
+<section id="paper" class="stop act-4 stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="paper" style="--ink-img:url(/assets/ink/paper.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十">十</span>
+<p class="kicker" aria-hidden="true">Paper never uploads. Neither does offline AI.</p>
+<h2>紙はアップロードされない<span class="tight">。</span>オフラインAIも同じです<span class="pk-r">。</span></h2>
+<p>日本は今も、紙とFAXとはんこで回っていて、世界からはよく冗談の種にされます。けれども、それには理由があります。紙は予測がつきます。手に取れます。責任の所在がはっきりします。書類は一か所にあり、その場所をあなたは知っています。はんこは、自分の引き出しにしまっておく鍵です。自分で押さないかぎり、あなたの名前で何かが起きることはありません。</p>
+<p>紙には、ほとんど誰も口にしない、もうひとつの静かな強みがあります。紙は、自分でどこかにアップロードされることがありません。鍵のかかったキャビネットの中の紙の書類は、外国のサーバーから提出を命じられることも、誰かのAIの学習に使われることも、聞いたこともない会社の情報漏えいで流出することもありません。日本の事務所は、その働き方そのもののおかげで、何十年も「初めからプライバシーが守られている」状態だったのです。</p>
+<p>今、それが急速に変わっています。事務所のデジタル化が進むにつれて、キャビネットにあったファイルが他人のコンピューターへ移っています。多くの場合、それがどこへ行くのか、誰も立ち止まって考えることなく。</p>
+<p>習慣は、まさに今つくられています。だからこそ、<span class="emphasis">まだ選ぶ時間があります</span>。</p>
+<p>では、ほかに、どこにもアップロードされないものは何でしょう。オフラインAIと、そこに入れたすべてのものです。鍵のかかったキャビネットと引き出しのはんこを、デジタルにしたものです。AIの速さと力はそのままに、紙がいつも与えてくれたプライバシーも手放さない。昔のやり方を安全にしていたものを失わずに、新しくなれるのです。</p>
+<blockquote class="pull-quote">デジタル化しても<span class="tight">、</span>アップロードはしない<span class="pk-r">。</span></blockquote>
+<p>そして日本は、大切なものについてどうすべきかをもう知っています。最良のものにお金をかけるか、買わないか。プライバシーにも同じ基準がふさわしいはずです。</p>
+<blockquote class="pull-quote">最良のものか<span class="tight">、</span>さもなければ買わない<span class="pk-r">。</span></blockquote>
+</div>
+</section>
+<section id="rent-or-build" class="stop act-4 stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="rent-or-build" style="--ink-img:url(/assets/ink/rent-or-build.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十一">十一</span>
+<p class="kicker" aria-hidden="true">Rent or build</p>
+<h2>借りるか<span class="tight">、</span>つくるか</h2>
+<p>情報を、旅をするものと考えてみてください。質問するたびに、書類を要約するたびに、メッセージを送るたびに、それは一回の旅です。あなたの情報は家を出て、どこかへ向かいます。</p>
+<p>クラウドAIでは、あなたの情報は他人の乗り物に乗ります。どこへ行くにもタクシーや電車を使うようなものです。便利ですし、自分で何かを持つ必要もありません。けれども、道を決めるのは他人で、記録をつけるのも他人です。Suicaは、あなたが通った駅をすべて覚えています。サービスを運営する側は、あなたがどこへ、いつ、どれくらいの頻度で行ったかを知っていて、その記録を出すよう求められることもあります。</p>
+<p>たまにしか出かけないのなら、たまの遠出や、自分で荷物を運びたい日のためだけなら、借りるのが理にかなっています。そのほうが安くて楽です。クラウドAIも同じです。</p>
+<p>けれども、暮らしはいつもそうとは限りません。車がなければ買い物にも行けない、雪と山のある土地に住んでいる、毎日あちこち移動しなければ仕事が成り立たない。そうなると、問いが変わります。自分の道、自分の荷物、自分の天気に合わせてつくった、自分の乗り物が必要になります。そこに本当のプライバシーの必要、誰にも記録されたくない移動が加わると、問いはさらに変わります。「借りるか、買うか」ではなく、「<span class="emphasis">借りるか、つくるか</span>」です。</p>
+<p>オフラインAIで大きな買い物はひとつだけ。エンジン、つまり機械です。それ以外はすべて無料です。モデルも、ツールも、設定も。ただし、すべてばらばらの部品のまま、一つずつ届きます。正しい部品を選び、組み立て、動かし、壊れたところを直す。それがノウハウです。それを私たちがお届けします。</p>
+<p>乗り物を、部品ごとに見ると、</p>
+<ul class="parts">
+<li><div class="parts-icon ink-art" data-brush data-ink="parts-1" style="--ink-img:url(/assets/ink/parts-1.webp)" aria-hidden="true"></div><span class="parts-text">エンジンは、コンピューター。ただひとつの本当の買い物です。</span></li>
+<li><div class="parts-icon ink-art" data-brush data-ink="parts-2" style="--ink-img:url(/assets/ink/parts-2.webp)" aria-hidden="true"></div><span class="parts-text">車体と運転の腕前は、AIモデル。無料でダウンロードできます。</span></li>
+<li><div class="parts-icon ink-art" data-brush data-ink="parts-3" style="--ink-img:url(/assets/ink/parts-3.webp)" aria-hidden="true"></div><span class="parts-text">ダッシュボードとハンドルは、話しかけたり打ち込んだりするアプリ。</span></li>
+<li><div class="parts-icon ink-art" data-brush data-ink="parts-4" style="--ink-img:url(/assets/ink/parts-4.webp);--red-img:url(/assets/ink/parts-4-red.webp)" data-red aria-hidden="true"></div><span class="parts-text">アクセサリーは、メール、カレンダー、ファイル、会計とのつながり。</span></li>
+<li><div class="parts-icon ink-art" data-brush data-ink="parts-5" style="--ink-img:url(/assets/ink/parts-5.webp)" aria-hidden="true"></div><span class="parts-text">交通ルールは、プライバシーの設定と、誰が使えるか。</span></li>
+<li><div class="parts-icon ink-art" data-brush data-ink="parts-6" style="--ink-img:url(/assets/ink/parts-6.webp);--red-img:url(/assets/ink/parts-6-red.webp)" data-red aria-hidden="true"></div><span class="parts-text">整備士と教習所の先生は、私たちです。</span></li>
+</ul>
+<p>そして、記録をつけるのは、あなただけです。</p>
+<p>オープンモデルは無料でダウンロードして使えます。けれども、無料は簡単という意味ではありません。新しいモデルは数週間ごとに出てきますし、設定しだいで大きく変わりますし、機械とソフトの相性も合わせなければなりません。部品は無料です。ノウハウは無料ではありません。</p>
+<p>自分でやればいいのでは？ できる人もいますし、それは素晴らしいことです。私は何か月もかかりました。たいていの経営者には何か月もの余裕はありません。回さなければならない事業があります。木材も釘も安いのに、大工さんに頼むのと同じ理由です。</p>
+<blockquote class="pull-quote">買うのはエンジンだけ<span class="tight">。</span>あとはノウハウです<span class="pk-r">。</span></blockquote>
+</div>
+</section>
+<section id="how-good" class="stop act-4 stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="how-good" style="--ink-img:url(/assets/ink/how-good.webp);--red-img:url(/assets/ink/how-good-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十二">十二</span>
+<p class="kicker" aria-hidden="true">How good is it, really?</p>
+<h2>実際<span class="tight">、</span>どれくらい使えるのか</h2>
+<p>誰もが最初に聞く質問です。率直にお答えします。</p>
+<ul><li>日常の仕事（書類を読んで要約する、手紙やメールの下書き、翻訳、メールの仕分け、自分のファイルについての質問に答える、録音をメモにする）については、今のオープンモデルはとても有能で、ほとんどの業務でクラウドAIとの差は小さくなっています。</li><li>いちばん難しい問題については、最新のクラウドのモデルがまだ先を行っています。けれども、その差は急速に縮まっています。無料のモデルが、一、二年前には最高の有料サービスにしかできなかったことをこなすようになり、数週間前に出たばかりのQwen 4のような最新のモデルは、さらに大きく進んでいます。</li><li>オフラインAIは、それだけでは今日のニュースを知りません。知っているのは、つくられた時点で学んだことと、あなたが与えるもの、たとえばあなたのファイルやメールです。最新の出来事は、これまでどおりネットで調べられます。</li><li>私たちが最初の一台としておすすめしている機械なら、速く動きます。人が読むよりはるかに速く書いてくれます。</li></ul>
+<p>ほとんどの点で、オフラインのシステムは、使い慣れたクラウドのサービスと同じように振る舞うよう、学ばせ、設定することができます。同じような会話、同じような手助け、同じようなツールとのつながり。そこまでたどり着くには、根気と道筋が必要です。その道筋を、私たちがわかりやすくします。</p>
+<p>エンジンとは、具体的には何でしょう。いちばん大事な数字はメモリです。コンピューターが一度に頭の中に置いておける量のことです。メモリが多いほど、より大きく賢い頭脳を動かせます。机の上に置けて、静かに動き、全力で働いていてもドライヤーより電気を使いません。</p>
+<p>では、持つのと借りるのとでは、どう違うのでしょう。クラウドAIは月ごとに借りるもので、借りたものにはメーターがついています。利用の上限、速度の制限、上がっていく料金プラン。オフラインAIは一度買えば終わりです。その後はメーターも上限もありません。どれだけ使ってもです。それで手に入るのは、計算の力だけではありません。安心と、何時間でも途切れず、上限なく働ける時間です。どんなクラウドの料金プランも、そこには遠く及びません。<span class="emphasis">値段のつけにくい価値です</span>。</p>
+<p>全部かゼロか、でもありません。旅行のときは車を借り、普段は自分の車を持つこともできます。ニュースの解説のような一般的で公のことにはクラウドAIを、個人的なこと、機密のこと、お客様に関することにはオフラインAIを。その線引きを一緒に考えることも、私たちの仕事です。</p>
+</div>
+</section>
+<section id="real-life" class="stop act-4 act-last stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="real-life" style="--ink-img:url(/assets/ink/real-life.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十三">十三</span>
+<p class="kicker" aria-hidden="true">What it looks like in real life</p>
+<h2>実際の暮らしでは<span class="tight">、</span>こうなります</h2>
+<p>多くの人にとってAIは、聞けば答えてくれるものです。その次の段階が、仕事をしてくれるAIです。メールを読み、やることの一覧を管理し、お知らせを送り、書類に記入し、注文をする。これをAIエージェントと呼びます。仕事をするには鍵が要ります。メールやファイルやカレンダーへのアクセス、ときにはパスワードも。だからこそ、AIがどこにいるかが大切なのです。デジタルの暮らし全体の鍵をクラウドのサービスに渡すのと、自宅にある機械に渡すのとでは、<span class="emphasis">まったく違う判断です</span>。</p>
+<p>しかもエージェントは、ほとんどの人が想像するよりずっと多くのことができます。頼まれるのを待ちません。あなたの一日を通して、夜のあいだも働き、一つの仕事を次の仕事へとつないでいきます。日々の仕事でいえば、たとえば、</p>
+<ul><li>夜のうちに届いたメールとメッセージをすべて読み、大事なものとそうでないものを分けて、あなたが席につく前に短い朝のまとめを用意する。誰から来たか、何を求めているか、今日が期限のものは何か。</li><li>返信を、あなたらしい言い回しで、きちんとした日本語や英語で下書きし、あなたは一言で承認するだけ。</li><li>ボールがあなたの側にある会話をすべて覚えていて、相手を待たせすぎる前に知らせる。</li><li>市役所や税務署、入管からの手紙を読み、三行で内容を伝え、期限をカレンダーに入れる。</li><li>予約を入れ、変更し、取り消し、二つの予定が重なったら気づく。</li><li>請求書や領収書を読み、銀行の明細と照らし合わせて、未払いのもの、二重に払ったもの、今週が期限のものを教える。</li><li>申込書から更新手続き、経費精算まで、気が重い書類を、あなた自身の記録にすでにある情報を使って記入する。</li><li>電話や会議やボイスメモを、誰が何をいつまでに約束したかの一覧つきの、きれいなメモにする。</li><li>デスクトップにたまったスキャンやダウンロードに名前をつけ、仕分け、整理して、「去年の春のあの書類」と頼むだけで見つかるようにする。</li><li>三つの見積りを比べ、契約書を読んで確認したほうがよい箇所を示し、打ち合わせの前にお客様について手元にあるものを全部まとめる。</li><li>いつもの注文を出し、配送を追いかけ、消耗品が切れる前に補充する。</li><li>月末のまとめを用意する。入ったもの、出たもの、まだ残っているもの。</li></ul>
+<p>インターネットが止まっても動きます。日本には地震も台風も停電もあります。クラウドAIは、つながりが切れれば止まります。オフラインのシステムは、ネットワークが止まっても動き続け、バッテリーがあれば停電も乗り切ります。そのためだけに一台備えている人もいます。医療の参考資料と、そのためにつくられたモデルがあれば、インターネットが止まり助けが遠い災害のときに、オフラインAIが応急手当てやトリアージの手引きを手伝うこともできます。</p>
+<p>オフラインは、決してネットにつながらないという意味ではありません。注文を出したりウェブサイトを確認したり、インターネットが必要な作業のときは、その作業のためだけに外へ出ます。考えることも、あなたのファイルも、あなたの履歴も、家にとどまります。買い物には出かけても、日記をお店に置いてはこないのと同じです。</p>
+<p>正直に申し上げておきます。ほかのAIと同じように、オフラインAIも間違えます。だからこそ、どのシステムにも品質のチェックと関門を設けて、大事な仕事は信頼する前に確かめるようにします。その仕組みを敷くことも、私たちの仕事です。</p>
+<p class="statement">鍵はAIが持っていて<span class="tight">、</span>AIが従うのはあなただけです<span class="tight">。</span>任せる相手を自分で持っているときにだけ<span class="tight">、</span>安心して任せられます<span class="pk-r">。</span></p>
+</div>
+</section>
+<div class="act-boundary b-calm" aria-hidden="true" style="--b-from:#F2EFE7;--b-to:#FBFAF6;--b-art-op:0.22"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-river.webp" alt=""></div><section id="shigyo" class="stop act-5 act-first stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="shigyo" style="--ink-img:url(/assets/ink/shigyo.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十四">十四</span>
+<p class="kicker" aria-hidden="true">For licensed professionals (士業)</p>
+<h2>士業の方へ</h2>
+<p>士業の方にとって、お客様の情報はお仕事そのものであり、法律で守秘が義務づけられています。書類が多く、期限が多く、気をつかう日本語も多い。それはまさにオフラインAIがいちばん得意とする仕事であり、まさに<span class="emphasis">事務所の外に出てはならない種類の情報</span>です。</p>
+<div class="album">
+<div class="profession">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="pro-bengoshi" style="--ink-img:url(/assets/ink/pro-bengoshi.webp)" aria-hidden="true"></div>
+<h3 class="prof-name" id="bengoshi">弁護士</h3>
+<ul><li>ご自身の事件記録、資料、調査を、自分以外には誰も届かない、索引つきの個人ライブラリーにできます。</li><li>そこに、ご自身が選んだ公開の法令、書籍、判例解説を重ね合わせることもできます。</li><li>AIに、その選び抜いた資料からだけ答えるよう指示すれば、すべての答えが信頼できる資料から出てきます。</li><li>何年分もの機密ファイルを数秒で検索し、定型の書面を下書きし、事件記録を要約し、外国語の書類を翻訳し、依頼者との面談の前にメモを用意する。</li></ul>
+<p class="client">依頼者のファイルは、事務所の外に出ることがありません。</p>
+</div>
+<div class="profession">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="pro-gyoseishoshi" style="--ink-img:url(/assets/ink/pro-gyoseishoshi.webp)" aria-hidden="true"></div>
+<h3 class="prof-name" id="gyoseishoshi">行政書士</h3>
+<ul><li>許認可の申請書を、提出の前に要件と照らし合わせて足りないものを挙げる。</li><li>依頼者自身の書類から、ビザの理由書の第一稿を書く。</li><li>外国の出生・婚姻・家族関係の書類を翻訳する。</li><li>遺産分割協議書など相続書類の第一稿を用意する。</li><li>そして過去のすべての案件を検索できる記憶として残しておけば、似た申請が何日もではなく何時間かで済みます。</li></ul>
+<p class="client">依頼者のパスポート、在留カード、収入、家族の情報は、事務所の中にとどまります。</p>
+</div>
+<div class="profession">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="pro-shihoshoshi" style="--ink-img:url(/assets/ink/pro-shihoshoshi.webp)" aria-hidden="true"></div>
+<h3 class="prof-name" id="shihoshoshi">司法書士</h3>
+<ul><li>山のような戸籍を読んで、相続登記のための相続関係説明図を下書きする。</li><li>登記簿を読み、提出の前に書類どうしの食い違いを指摘する。</li><li>不動産や会社の変更登記の申請書の第一稿を書く。</li><li>後見の記録を管理し報告書を下書きする。</li></ul>
+<p class="client">ご本人の財産の情報は、あなたの手から離れません。</p>
+</div>
+<div class="profession">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="pro-zeirishi" style="--ink-img:url(/assets/ink/pro-zeirishi.webp)" aria-hidden="true"></div>
+<h3 class="prof-name" id="zeirishi">税理士</h3>
+<ul><li>領収書と銀行の明細を読み、正しい勘定科目に振り分けて仕訳の第一稿をつくる。</li><li>おかしな仕訳を、問題になる前に指摘する。</li><li>申告の内容やルールの変更を説明する、わかりやすい手紙を下書きする。</li><li>相続税の案件で、財産の一覧の第一稿をつくる。</li><li>事務所の過去の仕事をもとに、職員の質問に答える。</li></ul>
+<p class="client">お客様の収入、財産、家族の事情は、事務所の中にとどまります。</p>
+</div>
+<div class="profession">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="pro-sharoushi" style="--ink-img:url(/assets/ink/pro-sharoushi.webp)" aria-hidden="true"></div>
+<h3 class="prof-name" id="sharoushi">社労士</h3>
+<ul><li>法改正のときにお客様の就業規則を起草・更新する。</li><li>助成金の申請書の第一稿を用意する。</li><li>給与と社会保険のデータの誤りや抜けを確認する。</li><li>お客様の日々の労務の質問に、その会社自身の規則とこれまでの助言をもとに答える。</li></ul>
+<p class="client">従業員のマイナンバー、給与、健康の情報は、事務所の中にとどまります。</p>
+</div>
+<div class="profession">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="pro-shindanshi" style="--ink-img:url(/assets/ink/pro-shindanshi.webp)" aria-hidden="true"></div>
+<h3 class="prof-name" id="shindanshi">中小企業診断士</h3>
+<ul><li>お客様の決算書を読んで分析の第一稿をつくる。</li><li>ヒアリングのメモを、事業計画書や補助金申請書の第一稿にする。</li><li>集めた市場の資料を要約する。</li><li>そして、すべてのお客様の戦略、数字、計画を、検索できる一つの非公開の場所にまとめておけます。</li></ul>
+
+</div>
+<div class="profession">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="pro-benrishi" style="--ink-img:url(/assets/ink/pro-benrishi.webp)" aria-hidden="true"></div>
+<h3 class="prof-name" id="benrishi">弁理士</h3>
+<ul><li>発明者のメモから明細書と請求項の第一稿を書き、新しいアイデアを集めておいた先行文献と比べることができます。</li></ul>
+<p class="client">まだ出願していない発明こそ、他人のコンピューターへ旅をさせてはいけないものです。</p>
+</div>
+</div>
+<p>そして、資格の種類にかかわらず、どの事務所でも。録音からの会議メモ、お客様へのふさわしい敬語での返信の第一稿、すべての期限と、返事を待っているすべてのお客様の管理、そして事務所がこれまでに書いたすべてのものの非公開で検索できるライブラリー。AIに、それだけを使い、ほかは使わないよう指示することもできます。</p>
+<p class="statement">お客様は<span class="tight">、</span>あなたを信頼して情報を預けています<span class="tight">。</span>これからは<span class="tight">、</span>その信頼を壊さずにAIを使えます<span class="pk-r">。</span></p>
+</div>
+</section>
+<section id="other-work" class="stop act-5 stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="other-work" style="--ink-img:url(/assets/ink/other-work.webp);--red-img:url(/assets/ink/other-work-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十五">十五</span>
+<p class="kicker" aria-hidden="true">Other work that handles what matters</p>
+<h2>大切なものを扱う<span class="tight">、</span>ほかのお仕事</h2>
+<p>自分のものではない、<span class="emphasis">人に渡せない情報</span>を扱うお仕事なら、同じことが言えます。</p>
+<ul><li>診療所や介護事業：患者さんの情報をネットに出さずに、記録や手紙の作成を手伝います。</li><li>設計やものづくりのチーム：まだ公開していない図面、仕様書、計画、出願前の特許も含めて、作業できます。</li></ul>
+<div class="album">
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-ryokan" style="--ink-img:url(/assets/ink/trade-ryokan.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">旅館・温泉宿</h3>
+<ul><li>予約メールとFAXを読み、到着日ごとの一覧にまとめる</li><li>アレルギーや特別なご要望を、厨房用の一枚にまとめる</li><li>海外のお客様に、その方の言葉で返信を書く</li><li>口コミへの返信の下書きをつくる</li></ul>
+<p class="client">お客様の名前、健康のこと、パスポートの情報は、宿の外に出ません。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-farm" style="--ink-img:url(/assets/ink/trade-farm.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">農家・果樹園・直売所</h3>
+<ul><li>メール・FAX・LINEで届いた注文を一つの一覧にする</li><li>発送伝票を準備する</li><li>確定申告のために、領収書と売上を仕分ける</li><li>お中元・お歳暮の時期に、常連のお客様への手紙を書く</li></ul>
+<p class="client">お客様の住所と購入の記録は、手元に残ります。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-koumuten" style="--ink-img:url(/assets/ink/trade-koumuten.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">工務店・リフォーム</h3>
+<ul><li>現場のメモと写真から、見積りの下書きをつくる</li><li>訪問の前に、そのお客様の過去の工事をまとめる</li><li>補助金の申請期限を追いかける</li><li>契約内容の説明文を、わかりやすく下書きする</li></ul>
+<p class="client">お客様の家の間取りと家計の話は、外に出ません。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-clinic" style="--ink-img:url(/assets/ink/trade-clinic.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">医院・歯科・整骨院</h3>
+<ul><li>紹介状の下書きをつくる</li><li>予約の依頼を整理する</li><li>来院の前に、患者さんの経過をまとめる</li><li>患者さんへのお知らせを書く</li></ul>
+<p class="client">病歴は、もっとも守るべき個人情報です。院の外には出ません。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-kaigo" style="--ink-img:url(/assets/ink/trade-kaigo.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">介護事業所</h3>
+<ul><li>日々の記録から、月の報告書の下書きをつくる</li><li>ご家族へのお便りを書く</li><li>計画書と記録の食い違いを見つける</li><li>シフトを組む</li></ul>
+<p class="client">利用者さんの健康とご家族の事情は、事業所の中にとどまります。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-fudousan" style="--ink-img:url(/assets/ink/trade-fudousan.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">不動産会社</h3>
+<ul><li>契約書を三行で要約する</li><li>重要事項説明の下書きをつくる</li><li>問い合わせへの返信を下書きする</li><li>更新時期を追いかける</li></ul>
+<p class="client">入居者さんの収入や身分証の情報は、会社の外に出ません。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-hoken" style="--ink-img:url(/assets/ink/trade-hoken.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">保険代理店</h3>
+<ul><li>満期の近いお客様の一覧をつくる</li><li>電話の前に、お客様の契約の経緯をまとめる</li><li>ご案内の手紙を下書きする</li></ul>
+<p class="client">お客様の家族構成と健康の情報は、代理店の中にとどまります。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-factory" style="--ink-img:url(/assets/ink/trade-factory.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">町工場・ものづくり</h3>
+<ul><li>FAXやPDFで届く注文書を読み取り、入力する</li><li>図面の改訂前と改訂後の違いを見つける</li><li>ベテランの手順を、マニュアルの形に書き起こす</li><li>見積りの下書きをつくる</li></ul>
+<p class="client">取引先の図面は、契約で守ると約束したものです。工場の外には出ません。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-juku" style="--ink-img:url(/assets/ink/trade-juku.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">学習塾・英会話教室</h3>
+<ul><li>生徒ごとの授業メモをまとめる</li><li>保護者へのお便りを書く</li><li>予定の変更を整理する</li><li>一人ひとりに合った練習問題をつくる</li></ul>
+<p class="client">子どもたちの情報は、教室の外に出ません。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-food" style="--ink-img:url(/assets/ink/trade-food.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">飲食店・小売店</h3>
+<ul><li>仕入れの注文を下書きする</li><li>メニューを英語・中国語・韓国語に訳す</li><li>シフトを組み、売上をまとめる</li></ul>
+<p class="client">この仕事の多くは、クラウドのAIでも構いません。正直にそうお伝えします。</p>
+</div>
+<div class="trade">
+<div class="brush-slot trade-art ink-art" data-brush data-ink="trade-academic" style="--ink-img:url(/assets/ink/trade-academic.webp)" aria-hidden="true"></div>
+<h3 class="prof-name">大学・研究者</h3>
+<ul><li>自分で集めた何千もの論文、史料、判例、古典のPDFを、索引つきの非公開ライブラリーにする</li><li>AIに、そのライブラリーからだけ答えるよう指示し、どの答えにも出典のページを添えさせる</li><li>学生のレポートや答案の採点の下書きと、一人ひとりへのコメントの第一稿をつくる。これまでに採点し手を入れた答案や、自分で作ったテンプレートから、あなた自身の採点のしかたを学ばせておけます</li><li>インタビューの録音や調査データを、研究室の外に出さずに文字起こしし、整理する</li><li>古い言語や外国語の資料を訳し、語句に注をつける</li><li>論文、研究費の申請書、講義のノートの第一稿を書き、引用が自分の資料と合っているか確かめる</li></ul>
+<p class="client">学生の答案、調査に協力した人のデータ、まだ発表していない研究は、あなたの手元から出ません。</p>
+</div>
+</div>
+</div>
+</section>
+<section id="personal" class="stop act-5 act-last stop-open stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="personal" style="--ink-img:url(/assets/ink/personal.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十六">十六</span>
+<p class="kicker" aria-hidden="true">And for you, personally</p>
+<h2>そして<span class="tight">、</span>あなた個人のために</h2>
+<p>これは事業者だけの話ではありません。</p>
+<p>信念としてオフラインAIを選ぶ人もいます。自分の暮らしがどこに保存されているのか、確かでありたい。自分の質問、手紙、健康の記録、家族のこと、お金のことを、誰が読めるのかを自分で決めたい。この時代のいちばん良い道具を、ほかに<span class="emphasis">誰が聞いているのかを気にせずに</span>使いたい。</p>
+<p class="statement">それがあなたなら<span class="tight">、</span>説明はいりません<span class="tight">。</span>あなたの人生で<span class="tight">、</span>あなたの情報です<span class="tight">。</span>鍵を自分で持っていたい<span class="tight">。</span>理由はそれで十分です<span class="pk-r">。</span></p>
+</div>
+</section>
+<div class="act-boundary b-calm" aria-hidden="true" style="--b-from:#FBFAF6;--b-to:#F2EFE7;--b-art-op:0.2"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-snow.webp" alt=""></div><section id="how-we-work" class="stop act-6 act-first stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="how-we-work" style="--ink-img:url(/assets/ink/how-we-work.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十七">十七</span>
+<p class="kicker" aria-hidden="true">How we work together</p>
+<h2>進め方</h2>
+<p>私たちは、自分の機械に投資する理由があり、それを本当に役立つものにできる人を求めている事務所や個人の方とお仕事をしています。<span class="emphasis">プライバシーも安全も手放さずに</span>、AIの恩恵を受けられます。</p>
+<p>一緒に進めるときの流れです。</p>
+<ol><li>ヒアリング：どのようにお仕事をされているか、何を手伝ってほしいか、どんな情報を扱い、それがどれくらい機密か。</li><li>見極め：AIが本当に役立つ作業はどれか、内側にとどめるべきデータはどれか、クラウドの道具で構わないのはどこか。</li><li>計画：ご要望と予算に合った機械、合ったモデル、そして事務所やご自宅にどう収めるか。</li><li>技術的な作業：今お使いのシステムとつなぐこと、データを取り込む流れをつくること、そのデータをAIが扱える形に変えること、そしてAIがそれをどう処理してよいかのルールを決めること。</li><li>仕事の流れ：毎日の作業を、システムが受け持つ決まった手順にします。</li><li>品質管理：チェックと関門を設けて、大事な仕事は信頼する前に確かめます。</li><li>研修：あなたと職員の方が、ふつうの言葉で、ご自分のペースで使い方を身につけます。</li><li>サポート：更新、新しく出たより良いモデル、そして何かが壊れたときの修理。</li></ol>
+<p>向いている方、向いていない方。たまに一般的な質問でAIを使うだけなら、おそらくクラウドAIで十分ですし、私たちもそうお伝えします。私たちがお手伝いするのは、次のような方々やチームです。</p>
+<ul><li>他人の個人情報を毎日扱っている。</li><li>職業上の守秘義務がある。</li><li>まだ公開していないアイデアや設計、計画に取り組んでいる。</li><li>AIを、たまにではなく、日々の仕事の深いところで使いたい。</li><li>ただ、自分の情報は自分のものであってほしい。</li></ul>
+<p>よくいただく質問です。</p>
+<div class="faq">
+<details><summary class="faq-q">パソコンに詳しくないといけません⁠か？</summary><div class="faq-a"><p>いいえ。メールが使えれば、これも使えます。</p></div></details>
+<details><summary class="faq-q">日本語で使えます⁠か？</summary><div class="faq-a"><p>はい。今のオープンモデルは、日本語をよく読み、よく書きます。</p></div></details>
+<details><summary class="faq-q">壊れたらどうなります⁠か？</summary><div class="faq-a"><p>サポートはサービスに含まれています。</p></div></details>
+<details><summary class="faq-q">ChatGPTも使い続けられます⁠か？</summary><div class="faq-a"><p>もちろんです。何をどちらで使うかを一緒に決めます。</p></div></details>
+<details><summary class="faq-q">機械は誰のものです⁠か？</summary><div class="faq-a"><p>あなたのものです。ほかの事務機器と同じです。</p></div></details>
+<details><summary class="faq-q">古くなりません⁠か？</summary><div class="faq-a"><p>機械は何年も使えますし、モデルは新しく良いものが出たら、無料で入れ替えられます。</p></div></details>
+</div>
+<p class="statement">エンジンから毎日の仕事まで<span class="tight">。</span>あなたの仕事の流れを<span class="tight">、</span>あなたの機械で<span class="tight">、</span>あなたの鍵のもとに<span class="pk-r">。</span></p>
+</div>
+</section>
+<section id="why" class="stop act-6 stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="why" style="--ink-img:url(/assets/ink/why.webp);--red-img:url(/assets/ink/why-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十八">十八</span>
+<p class="kicker" aria-hidden="true">Why I started this</p>
+<h2>このことを始めた理由</h2>
+<p>始まりは、ひとつの確定申告でした。</p>
+<p>私はデービッド・ギャンです。アメリカで育ちました。アメリカでは、人々のデータを集めるのはごく当たり前のことです。そして私は日本で暮らしと会社を築きました。日本は、プライバシーが仕組みに組み込まれている国です。その二つのあいだで暮らしてきたからこそ、このことがはっきり見えるのだと思います。</p>
+<p>私は、何でもChatGPTに話しかける、ごく普通のインターネット利用者でした。そこへ、初めての国をまたぐ税の申告と、自分の会社の複雑な国際的な会計がやってきました。そのとき、AIでもウェブ検索でも、それについて質問すること自体が安全なのか、確信が持てないことに気づいたのです。どの質問も、いつか保存され、読まれるかもしれないと感じました。いちばん助けが必要なことほど、聞くのを控えていました。</p>
+<p>その疑いが、長い道のりの始まりでした。データがどう動き、どこに保存され、誰がそこに届くのかを学ぶ道です。</p>
+<p>自分のオフラインのシステムをつくって、それが変わりました。今では、そのシステムが私のメールとメッセージを読み、大事なものを分け、私が忘れかけていることを思い出させてくれます。まだ予約していない打ち合わせ、まだ払っていない請求書、三日も返事をしていない友人。私の代わりに注文をし、ファイルを整理してくれます。パスワードや支払いの情報も預かっていて、それをどこにも送りません。その多くは、インターネットなしで動きます。クラウドのサービスにこんなことを任せるのは、決してしなかったでしょう。自分のシステムに任せられるのは、それが従うのが私だけだからです。今の私は、気兼ねなく仕事を任せています。すべての鍵を自分で持っているからです。</p>
+<p>私はこの世界に、内部の人間としてではなく、一人の利用者として入ってきました。何がわかりにくいかを知っているのは、私自身がわからなかったからです。私に学べたのなら、道はあります。その道を、あなたのために短くするのが私の仕事です。</p>
+<p>私はAIに反対しているのではありません。データをどこに置くかを選べるべきだ、と考えているのです。私は、自分に選択肢があることを知りませんでした。今は、<span class="emphasis">誰もが選べるのだと知ってほしい</span>のです。</p>
+</div>
+</section>
+<div class="act-boundary b-dark" aria-hidden="true" style="--b-from:#F2EFE7;--b-to:#1a1a1a;--b-art-op:0.12"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-crows.webp" alt=""></div><section id="library" class="stop act-6 sumi stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="library" style="--ink-img:url(/assets/ink/library.webp);--red-img:url(/assets/ink/library-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="十九">十九</span>
+<p class="kicker" aria-hidden="true">The library</p>
+<h2>ライブラリー</h2>
+<p>私たちは、情報が自分の手元以外の場所にあるときに何が起きるのかを、自動で更新される記録として続けています。世界の大手IT企業から、日本企業のウェブセキュリティの不備まで。<span class="emphasis">怖がらせるためではなく</span>、そこにある「型」をお見せするためです。</p>
+<p>どの事例も、同じ形でお伝えします。</p>
+<ul><li>何が起きたのか、専門用語を使わずに二文で。</li><li>どんな種類のデータが関わっていたのか。</li><li>ふつうの人や小さな事業者にとって、それが何を意味するのか。</li><li>データを手元で持っていたら、どう違っていたのか。</li></ul>
+<p>事例は、いくつかの種類に分かれます。</p>
+<ul><li>法的な請求：裁判所、警察、政府に渡されたデータ。</li><li>侵害と漏えい：盗まれた、または誤って公開されたデータ。</li><li>日本での攻撃：日本の企業や病院へのランサムウェアなどの攻撃。</li><li>AI特有のもの：公開されてしまった会話、学習に使われた会話。</li><li>職場：クラウドの道具に入力された機密情報。</li><li>方針の変更：会社が、あなたのデータについての規約を変えたとき。</li></ul>
+<p>そして事例と並んで、オフラインAIが日々どんなことをしているのかの短いお話も載せています。心配だけでなく、可能性を持ち帰っていただけるように。</p>
+<div class="library" data-filters='{"legal": "法的な請求", "ai": "AI特有のもの", "japan": "日本での攻撃", "breach": "侵害と漏えい", "policy": "方針の変更", "workplace": "職場"}' data-all="すべて" data-more="続きを読む" data-less="閉じる">
+<article class="case" id="case-2026-dhs-google-subpoena" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2026-dhs-google-subpoena" style="--ink-img:url(/assets/ink/library-2026-dhs-google-subpoena.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">「寛大な処置を」とメールした4時間後、Googleに彼の情報の提出命令</h3>
+<p class="case-meta"><span class="case-date">2026年2月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">退職した67歳の男性が、アフガニスタン出身の難民申請者への寛大な処置を求めて、米国土安全保障省の弁護士にメールを送りました。その4時間後、同省は裁判所を通さない行政の召喚状をGoogleに出し、男性のアカウントの情報を求めました。Googleは本人に、7日間の猶予があることを知らせました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>アカウントの利用日時、把握しているすべてのIPアドレスと住所、支払いと本人確認の情報。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>礼儀正しいメール1通で、役所がIT企業に、ある人について知っていることのすべてを求めました。裁判官は関わっていません。本人が知ったのは、Googleが知らせることを選んだからにすぎません。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>メールを送れば、相手には届きます。それは避けられません。けれども、日々の調べものや下書き、相談までクラウドに預けていなければ、誰かが会社に求めても、そこにあなたの暮らしの記録はほとんどありません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.aclu.org/press-releases/aclu-moves-to-quash-abusive-subpoena-aimed-at-tracking-down-man-who-criticized-department-of-homeland-security" rel="noopener noreferrer">ACLU, February 2026</a>、<a href="https://techcrunch.com/2026/02/03/homeland-security-is-trying-to-force-tech-companies-to-hand-over-data-about-trump-critics" rel="noopener noreferrer">TechCrunch, 3 February 2026</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-openai-government-requests" data-cat="ai legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-openai-government-requests" style="--ink-img:url(/assets/ink/library-2025-openai-government-requests.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">OpenAIが公表:政府や捜査機関からの利⁠用⁠者データの請求を、半年ごとに数えている</h3>
+<p class="case-meta"><span class="case-date">2025年12月</span><span class="case-cat">AI特有のもの</span></p>
+<p class="case-summary">OpenAIは、警察や政府機関から受けた利用者データの請求を、透明性レポートで公表するようになりました。アカウントの情報を求めるものと、会話そのものを求めるものに分け、緊急の請求や、アメリカの国家安全保障に関わる命令の件数の幅（2025年下半期は0〜249件）も載せています。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>アカウントの情報と、ChatGPTでの会話そのもの。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>これはAI版の、ふだんの光景です。人々がChatGPTに入力したことへの請求は、もう半年ごとに表にして数えるほど、当たり前のことになっています。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械で動くAIへの請求は、どこの会社の表にも載りません。そもそも求める先がないからです。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://openai.com/trust-and-transparency/" rel="noopener noreferrer">OpenAI, Trust and Transparency</a>、<a href="https://cdn.openai.com/trust-and-transparency/report-2025h2-government-requests-for-user-data.pdf" rel="noopener noreferrer">OpenAI, government requests report, July–December 2025</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-askul" data-cat="japan breach">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-askul" style="--ink-img:url(/assets/ink/library-2025-askul.webp);--red-img:url(/assets/ink/library-2025-askul-red.webp)" data-red aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">アスクルとLOHACOで、注文が止まった</h3>
+<p class="case-meta"><span class="case-date">2025年10月19日</span><span class="case-cat">日本での攻撃</span></p>
+<p class="case-summary">2025年10月19日、事務用品のアスクルがランサムウェアの攻撃を受け、「ASKUL」や「LOHACO」のネット注文と出荷が止まりました。12月の発表では、約74万件の情報の流出が確認されました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>事業所や個人のお客様の情報、取引先の情報、社員の情報。クレジットカード情報は含まれていないと発表されています。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>自分の会社が狙われなくても、情報を預けている相手が攻撃されれば、自分の情報も一緒に出ていきます。流出した情報を使ったなりすましメールへの注意も呼びかけられました。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>買い物をすれば、届け先の住所は相手に渡ります。それは避けられません。けれども、あなたのお客様の名簿や記録まで外のサービスに置く必要はありません。自分の機械にあれば、どこかの会社が攻撃されても、お客様の情報は巻き込まれません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.itmedia.co.jp/news/article/2512/12/1251212106/" rel="noopener noreferrer">ITmedia NEWS, 2025年12月12日</a>、<a href="https://netshop.impress.co.jp/node/15108" rel="noopener noreferrer">ネットショップ担当者フォーラム, 2025年11月</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-palisades-chatgpt" data-cat="legal ai">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-palisades-chatgpt" style="--ink-img:url(/assets/ink/library-2025-palisades-chatgpt.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">山火事の容疑者が、何か月も前にChatGPTに頼んだ絵が証拠に</h3>
+<p class="case-meta"><span class="case-date">2025年10月8日</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2025年10月、ロサンゼルスで多くの犠牲者を出したパリセーズ火災について、アメリカの検察は火をつけた疑いで男を起訴しました。証拠として挙げたものの中に、男が何か月も前にChatGPTに作らせた、燃える森や「ディストピアの絵」の画像がありました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>ChatGPTへの依頼の文章と、作られた画像。端末やアカウントから集められたほかの証拠と並べて示されました。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>何か月も前にAIに頼んだことが、法廷で「そのときの心の中」として読み上げられることがあります。何気ない一言も、記録として残っています。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械の中だけのやりとりは、どこかの会社のサーバーに積み上がりません。残すか消すかは、あなたが決められます。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.axios.com/2025/10/08/jonathan-rinderknecht-palisades-fire-chatgpt" rel="noopener noreferrer">Axios, 8 October 2025</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-dhs-chatgpt-warrant" data-cat="legal ai">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-dhs-chatgpt-warrant" style="--ink-img:url(/assets/ink/library-2025-dhs-chatgpt-warrant.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">捜査当局が、ChatGPTの利⁠用⁠者の情報を令状で求めた</h3>
+<p class="case-meta"><span class="case-date">2025年10月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2025年10月、アメリカの児童搾取事件の捜査で、容疑者がChatGPTを使っていたことがわかり、国土安全保障省の捜査官が令状でOpenAIに利用者の情報を求めていたことが、公開された裁判資料で明らかになりました。ChatGPTの利用者について知られている、初めての令状とされています。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>その人がChatGPTに入力した内容、ほかの会話、名前、住所、支払いの情報。引用された入力そのものは、シャーロック・ホームズについての何気ない質問でした。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>クラウドのAIに入力したことは、その会社の「業務の記録」です。裁判所の令状があれば、事件と関係のない会話も含めて、差し出すよう求められます。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>会話が自分の機械にあれば、令状を送る先の会社がありません。あなたについて何かが必要になったら、その求めはあなたのところに来ます。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://cyberlaw.stanford.edu/blog/2025/10/eight-or-so-questions-to-ask-about-the-chatgpt-warrant" rel="noopener noreferrer">Stanford CIS, October 2025</a>、<a href="https://gizmodo.com/dhs-asks-openai-to-unmask-user-behind-chatgpt-prompts-possibly-the-first-such-case-2000674472" rel="noopener noreferrer">Gizmodo, October 2025</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-asahi" data-cat="japan">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-asahi" style="--ink-img:url(/assets/ink/library-2025-asahi.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">アサヒグループで、受注と出荷が止まった</h3>
+<p class="case-meta"><span class="case-date">2025年9月29日</span><span class="case-cat">日本での攻撃</span></p>
+<p class="case-summary">2025年9月29日、アサヒグループがランサムウェアの攻撃を受け、国内のグループ各社で受注と出荷のシステムが止まりました。12月にシステムでの受注・出荷を再開するまで、一部を手作業でしのぐことになりました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>問い合わせをしたお客様、社員とその家族、取引先など、191万件を超える個人情報が流出したおそれがあると発表されました（2025年11月）。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>大きな会社でも、システムが止まれば電話と紙に戻るしかありませんでした。影響は、商品を待つ取引先のお店にも広がりました。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>紙と手作業で仕事を続けられたことは、昔のやり方の強さです。同じように、インターネットがなくても動くオフラインの道具を持っておけば、つながりが切れても仕事の多くを続けられます。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://internet.watch.impress.co.jp/docs/news/2052500.html" rel="noopener noreferrer">INTERNET Watch, 2025年10月</a>、<a href="https://www.sakigake.jp/news/article/20251127CO0054/" rel="noopener noreferrer">秋田魁新報（共同通信）, 2025年11月27日</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-openai-flagged-chats" data-cat="ai policy">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-openai-flagged-chats" style="--ink-img:url(/assets/ink/library-2025-openai-flagged-chats.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">OpenAI「危険と判断した会話は人が読み、警察に知らせることがある」</h3>
+<p class="case-meta"><span class="case-date">2025年8月26日</span><span class="case-cat">AI特有のもの</span></p>
+<p class="case-summary">2025年8月、OpenAIは利用者の安全についての文章で、システムが目をつけた会話は少人数の担当者が読むこと、そして他人に深刻な危害が差し迫っていると判断すれば、警察に知らせることがあると説明しました。自傷のおそれについては、ChatGPTでの会話のきわめて私的な性質を尊重して、今は警察に知らせていないとしています。どんな会話が目をつけられるのかは、詳しく書かれていません。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>ChatGPTでの会話そのもの。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>クラウドのAIは、閉じたノートではありません。会社のソフトウェアが一緒に読み、担当者が会話を開くことができ、いつ警察に知らせるかは会社が決めます。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械には、読む担当者も、通報を決める人もいません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://openai.com/index/helping-people-when-they-need-it-most/" rel="noopener noreferrer">OpenAI, 26 August 2025</a>、<a href="https://futurism.com/openai-scanning-conversations-police" rel="noopener noreferrer">Futurism</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-chatgpt-shared-links" data-cat="ai breach">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-chatgpt-shared-links" style="--ink-img:url(/assets/ink/library-2025-chatgpt-shared-links.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">共有したChatGPTの会話が、Google検索に出てきた</h3>
+<p class="case-meta"><span class="case-date">2025年7月31日</span><span class="case-cat">AI特有のもの</span></p>
+<p class="case-summary">ChatGPTの会話をリンクで共有するとき、「検索エンジンに表示する」という欄にチェックを入れた会話が、Googleなどの検索結果に載り、誰でも読める状態になりました。2025年7月末に報道された時点で4,500件を超える会話が見つかり、OpenAIは8月初めにその機能を取り下げました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>人々がAIにした相談そのもの。心の悩みや仕事のことなど、個人的な内容や、名前などの個人情報が含まれたものもありました。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>誰かがハッキングしたわけではありません。小さなチェック欄ひとつと検索エンジンだけで、個人的な相談が公開されました。会話に出てくる人たちは、そのことを知りませんでした。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械の中だけにある会話は、検索エンジンが拾える場所にそもそも置かれません。共有するかどうかは、ファイルを手渡すときと同じように、毎回あなたが決めることになります。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines" rel="noopener noreferrer">TechCrunch, 31 July 2025</a>、<a href="https://www.theregister.com/2025/08/01/openai_removes_chatgpt_selfdoxing_option/" rel="noopener noreferrer">The Register, 1 August 2025</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-csupo-google-android" data-cat="breach">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-csupo-google-android" style="--ink-img:url(/assets/ink/library-2025-csupo-google-android.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">Androidスマホが持ち主の知らないうちにGoogleへデータを送信。陪審が約3億1,400万ドルの支払いを命じた</h3>
+<p class="case-meta"><span class="case-date">2025年7月1日</span><span class="case-cat">侵害と漏えい</span></p>
+<p class="case-summary">アメリカ・カリフォルニア州の裁判で、州内の約1,400万人のAndroid利用者が、スマホが置いてあるだけのときにも携帯電話の回線でGoogleに情報を送り、持ち主が料金を払っているデータ通信を使っていたと訴えました。2025年7月1日、陪審はGoogleの責任を認め、3億1,462万6,932ドルの支払いを命じました。Googleは判断を不服とし、控訴するとしています。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>スマホから、持ち主の知らないうちにGoogleへ送られていた情報と、そのために使われた、持ち主が払っているデータ通信。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>ポケットの中のスマホが、持ち主に断りなく、持ち主の通信料で、メーカーと話し続けていました。対象となった人の多くは、支払いが届くまで知りませんでした。会社のクラウドにつながった機械は、会社のためにも働いています。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>外に連絡しないコンピューターは、知らないうちに何かを送ることもありません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://therecord.media/google-lawsuit-data-collection-android-cellular" rel="noopener noreferrer">The Record</a>、<a href="https://news.bloomberglaw.com/litigation/google-owes-314-million-for-misusing-android-cell-phone-data" rel="noopener noreferrer">Bloomberg Law</a></p>
+<p class="case-note">※ 株式会社頑固の代表も、この件の被害者の一人です。彼の情報も、本人の同意のないままGoogleに持ち出されていました。2026年12月、集団訴訟の支払いが届きました。</p>
+</div>
+</article>
+<article class="case" id="case-2025-altman-no-privilege" data-cat="ai legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-altman-no-privilege" style="--ink-img:url(/assets/ink/library-2025-altman-no-privilege.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">OpenAIのCEO自身が「ChatGPTの会話には、法的な守秘の保護がない」</h3>
+<p class="case-meta"><span class="case-date">2025年7月</span><span class="case-cat">AI特有のもの</span></p>
+<p class="case-summary">2025年7月、OpenAIのサム・アルトマンCEOはポッドキャストで、医師や弁護士、カウンセラーに話したことは法律で守られるのに、ChatGPTに話したことは守られないと話しました。OpenAIが訴えられれば、その会話を差し出すよう求められることがあり得るというのです。本人はそれを「とてもおかしい」と言い、新しい法的な保護を求めましたが、そうした保護はまだありません。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>人々がChatGPTに打ち明けた相談。心のこと、健康のこと、人間関係や仕事のこと。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>いちばん大きなAI企業のトップが、はっきり言っています。クラウドのAIに打ち明けたことは、裁判で差し出すよう命じられることがあります。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械で動くAIには、命令を受け取る会社がありません。打ち明けた話は、あなたの手元にとどまります。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://techcrunch.com/2025/07/25/sam-altman-warns-theres-no-legal-confidentiality-when-using-chatgpt-as-a-therapist" rel="noopener noreferrer">TechCrunch, 25 July 2025</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-japan-active-cyber-defence" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-japan-active-cyber-defence" style="--ink-img:url(/assets/ink/library-2025-japan-active-cyber-defence.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">日本でも「能動的サイバー防御」の法律が成立。政府が通信の情報を取得できるように</h3>
+<p class="case-meta"><span class="case-date">2025年5月16日</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2025年5月16日、国会は能動的サイバー防御のための法律を成立させました。攻撃を見つけるために、日本の国境をまたぐ通信の情報を政府が取得できるようにし、警察や自衛隊が攻撃元のサーバーに対処できるようにするものです。取得には、新しく置かれる独立した委員会の事前の承認が必要で、2026年中の施行が予定されています。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>国境をまたいで流れる通信の情報。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>これは身近な話です。ルールは多くの国より厳しくつくられていますが、向かう方向はどこも同じです。外を流れるデータは、日本でも、政府が見ることがあり得ます。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>建物の外に出ないデータは、そもそもその回線の上にありません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.nippon.com/ja/in-depth/d01147/" rel="noopener noreferrer">nippon.com</a>、<a href="https://internet.watch.impress.co.jp/docs/special/2016936.html" rel="noopener noreferrer">INTERNET Watch</a></p>
+</div>
+</article>
+<article class="case" id="case-2025-openai-preservation-order" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2025-openai-preservation-order" style="--ink-img:url(/assets/ink/library-2025-openai-preservation-order.webp);--red-img:url(/assets/ink/library-2025-openai-preservation-order-red.webp)" data-red aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">削除したはずの会話を、裁判所が保存させた</h3>
+<p class="case-meta"><span class="case-date">2025年5月13日</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2025年5月、ニューヨーク・タイムズなどが起こした著作権訴訟で、アメリカの裁判所はOpenAIに、利用者が削除した会話も含めてChatGPTの会話記録を保存するよう命じました。訴訟とは関係のない何百万人もの会話が対象となり、新たな保存の義務は9月末に終わりましたが、それまでに保存された記録は残されています。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>ChatGPTとの会話の記録。利用者が「削除」した会話も含みます。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>削除ボタンを押しても、会社が他人の裁判で保存を命じられれば、記録は残ります。利用者は裁判の当事者ではないので、口を出すことができませんでした。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>会話が自分の機械にあれば、命令を送る先の会社がありません。削除すれば、本当に消えます。ただ一つの控えは、あなたのものだからです。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://openai.com/index/response-to-nyt-data-demands/" rel="noopener noreferrer">OpenAI, June–October 2025</a>、<a href="https://engadget.com/ai/openai-no-longer-has-to-preserve-all-of-its-chatgpt-data-with-some-exceptions-192422093.html" rel="noopener noreferrer">Engadget, October 2025</a></p>
+</div>
+</article>
+<article class="case" id="case-2024-lyc-transparency" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2024-lyc-transparency" style="--ink-img:url(/assets/ink/library-2024-lyc-transparency.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">LINEヤフーにも、捜査機関からの開示の求めが毎日のように届いている</h3>
+<p class="case-meta"><span class="case-date">2024年12月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">LINEやYahoo! JAPANを運営するLINEヤフーは、捜査機関などから受けた利用者情報の開示の求めと、そのうち応じた件数を、半年ごとに「透明性レポート」で公表しています。2024年下半期には、たとえば台湾からの865件の求めのうち、99.65%で情報が開示されました。国内からの求めの多くは、詐欺や財産をめぐる犯罪の捜査です。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>アカウントの登録情報や利用の記録など。求めの中身によって変わります。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>日本で多くの人が毎日使うアプリにも、こうした求めは毎日のように届いています。会社が持っている情報は、差し出されることがあります。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>事務所の外に出ていない情報は、どの会社の開示件数にも数えられません。求められる場所に、そもそもないからです。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.lycorp.co.jp/ja/privacy-security/privacy/transparency/" rel="noopener noreferrer">LINEヤフー 透明性レポート</a>、<a href="https://www.lycorp.co.jp/en/privacy-security/privacy/transparency/reports/2024h2/" rel="noopener noreferrer">LY Corporation, Transparency Report 2024 H2</a></p>
+</div>
+</article>
+<article class="case" id="case-2024-apple-japan-requests" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2024-apple-japan-requests" style="--ink-img:url(/assets/ink/library-2024-apple-japan-requests.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">日本の当局からアップルへ、半年で642件のアカウント情報の請求。74%で情報を提供</h3>
+<p class="case-meta"><span class="case-date">2024年12月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">アップルが公表した2024年7月〜12月の透明性レポートによると、日本の警察などからアップルへのアカウント情報の請求は642件、対象は1,753アカウントでした。アップルは64件に異議を唱えるか拒みましたが、74%の請求で何らかのデータを提供しました。同じ半年に、端末についての請求が838件、支払い情報についての請求が1,031件ありました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>名前や住所などのアカウントの情報。端末や支払いの情報についての請求もあります。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>これは、ふだんの光景です。有名な事件ではなく、日本から半年ごとに数百件の決まりきった請求があり、その多くに応じています。会社のサーバーにあるアカウントは、この方法で届きます。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>事務所の中のコンピューターは、どの会社の請求の一覧にも載りません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.apple.com/legal/transparency/pdf/requests-2024-H2-en.pdf" rel="noopener noreferrer">Apple Transparency Report, July–December 2024</a></p>
+</div>
+</article>
+<article class="case" id="case-2024-telegram-policy" data-cat="policy legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2024-telegram-policy" style="--ink-img:url(/assets/ink/library-2024-telegram-policy.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">創業者の逮捕のあと、Telegramが利⁠用⁠者のIPアドレスと電話番号を当局に渡す方針に</h3>
+<p class="case-meta"><span class="case-date">2024年9月</span><span class="case-cat">方針の変更</span></p>
+<p class="case-summary">創業者のパベル・ドゥロフ氏が2024年8月にフランスで逮捕された数週間後、Telegramは規約を変えました。司法当局から正式な命令があれば、犯罪の疑いのある利用者のIPアドレスと電話番号を開示するというものです。それまでは、テロの容疑者の場合に限るとしていました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>利用者のIPアドレスと電話番号。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>プライバシーを理由に選ばれていたアプリが、一夜で約束を変えました。変わった約束は、すでに預けてあるすべてのものに及びます。会社の方針は保証ではなく、圧力がかかれば書き換えられます。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械の上の約束は、あなたが決めるものです。誰かが逮捕されても、規約が書き換わることはありません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.theregister.com/2024/09/23/telegram_tcs_suspect_info/" rel="noopener noreferrer">The Register, 23 September 2024</a>、<a href="https://fortune.com/2024/09/24/telegram-provide-user-info-governments-legal-requests-pavel-durov/" rel="noopener noreferrer">Fortune, 24 September 2024</a></p>
+</div>
+</article>
+<article class="case" id="case-2024-kadokawa" data-cat="japan breach">
+<div class="brush-slot ink-art" data-brush data-ink="library-2024-kadokawa" style="--ink-img:url(/assets/ink/library-2024-kadokawa.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">KADOKAWAとニコニコが、約二か月止まった</h3>
+<p class="case-meta"><span class="case-date">2024年6月8日</span><span class="case-cat">日本での攻撃</span></p>
+<p class="case-summary">2024年6月、KADOKAWAグループのデータセンターがランサムウェアを含む攻撃を受け、ニコニコを中心としたサービスが止まりました。ニコニコ動画が本格的に再開したのは8月5日で、その時点で254,241人分の個人情報の流出が確認されました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>社員、取引先、グループの学校に通う生徒や保護者などの個人情報。ニコニコ利用者のアカウント情報の流出は確認されていないと発表されています。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>始まりは、社員一人のアカウント情報が盗まれたことだとみられています。一つの鍵から、会社のサーバー全体に広がりました。流出した人の中には、その会社と直接取引をしていない生徒や保護者も含まれていました。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>大きなサービスに預けた情報は、ほかの多くの人の情報と同じ場所に置かれ、一度の侵入で全員がさらされます。自分の機械に置いておけば、狙われる理由も、一度に失うものも小さくなります。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.itmedia.co.jp/news/article/2408/05/1240805146/" rel="noopener noreferrer">ITmedia NEWS, 2024年8月5日</a>、<a href="https://scan.netsecurity.ne.jp/article/2024/08/14/51468.html" rel="noopener noreferrer">ScanNetSecurity, 2024年8月14日</a></p>
+</div>
+</article>
+<article class="case" id="case-2023-push-notifications" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2023-push-notifications" style="--ink-img:url(/assets/ink/library-2023-push-notifications.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">スマホの「通知」の記録まで、各国政府がAppleとGoogleに求めていた</h3>
+<p class="case-meta"><span class="case-date">2023年12月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2023年12月、アメリカのロン・ワイデン上院議員が、外国やアメリカの政府機関がAppleとGoogleにスマホのプッシュ通知の記録を求めていたことを明らかにしました。両社はそれまで、そのことを口外することを禁じられていました。その後Appleは、こうした求めに裁判官の命令を必要とするようにしました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>どのアプリが、いつ、どのアカウントに通知を送ったか。場合によっては、通知の文面そのもの。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>ロック画面に出る小さな通知でさえ、会社のサーバーを通り、そこに記録を残しています。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>事務所の中で動くAIの知らせは、外の会社のサーバーを通らずにあなたに届きます。記録が残るのは、あなたの機械の中だけです。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.wyden.senate.gov/news/press-releases/wyden-seeks-answers-from-justice-department-on-alleged-surveillance-of-apple-and-google-mobile-push-notifications" rel="noopener noreferrer">Senator Ron Wyden, December 2023</a>、<a href="https://www.wyden.senate.gov/imo/media/doc/wyden_smartphone_push_notification_surveillance_letter.pdf" rel="noopener noreferrer">Wyden's letter (PDF)</a></p>
+</div>
+</article>
+<article class="case" id="case-2023-nagoya-port" data-cat="japan">
+<div class="brush-slot ink-art" data-brush data-ink="library-2023-nagoya-port" style="--ink-img:url(/assets/ink/library-2023-nagoya-port.webp);--red-img:url(/assets/ink/library-2023-nagoya-port-red.webp)" data-red aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">名古屋港のコンテナターミナルが止まった</h3>
+<p class="case-meta"><span class="case-date">2023年7月4日</span><span class="case-cat">日本での攻撃</span></p>
+<p class="case-summary">2023年7月4日、名古屋港のコンテナを管理するシステムがランサムウェアに感染し、すべてのコンテナターミナルでトレーラーへの積み下ろしが止まりました。すべての作業が再開したのは、7月6日の夕方でした。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>港でコンテナの出し入れを管理するシステムと、そのすべてのサーバー。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>入り口は、遠くから保守するための接続機器の弱点だったとみられています。日本有数の港が、外とつながる一本の線から二日半止まりました。港で荷物を待つ小さな会社にも、そのまま響きます。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>手元に置くことだけで、ランサムウェアを防げるわけではありません。大切なのは、外から入れる道をできるだけ減らすことと、つながりが切れても動き続ける仕組みと控えを持っておくことです。オフラインのシステムは、ネットワークが止まっても動き続けます。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://internet.watch.impress.co.jp/docs/news/1521097.html" rel="noopener noreferrer">INTERNET Watch, 2023年7月</a>、<a href="https://www.mlit.go.jp/kowan/content/001633393.pdf" rel="noopener noreferrer">国土交通省（コンテナターミナルにおける情報セキュリティ対策等検討委員会）</a></p>
+</div>
+</article>
+<article class="case" id="case-2023-source-code-paste" data-cat="workplace">
+<div class="brush-slot ink-art" data-brush data-ink="library-2023-source-code-paste" style="--ink-img:url(/assets/ink/library-2023-source-code-paste.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">社員が、機密のソースコードをChatGPTに貼り付けた</h3>
+<p class="case-meta"><span class="case-date">2023年4月</span><span class="case-cat">職場</span></p>
+<p class="case-summary">2023年4月、世界的な大手電機メーカーのエンジニアが、不具合を直してもらおうと、社内の機密のソースコードをChatGPTに貼り付けました。会社は翌月、社用の機器で生成AIを使うことを禁止しました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>社内のソースコード。報道では、会議の録音を丸ごと入力して議事録を作らせた例もありました。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>社員は悪いことをしようとしたのではなく、早く仕事を片づけたかっただけです。会社がルールを決める前に、情報はもう外に出ていました。小さな事務所でも、職員が自分のスマートフォンでAIを使えば、同じことが起こります。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>事務所の中に、誰でも安心して使えるAIがあれば、職員が外のサービスに貼り付ける理由はなくなります。早く片づけたい気持ちと、情報を守ることが、同じ方向を向きます。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://fortune.com/2023/05/02/samsung-bans-employee-use-chatgpt-data-leak/" rel="noopener noreferrer">Fortune, 2 May 2023</a>、<a href="https://www.theregister.com/2023/05/02/samsung_generative_ai_ban/" rel="noopener noreferrer">The Register, 2 May 2023</a></p>
+</div>
+</article>
+<article class="case" id="case-2022-osaka-hospital" data-cat="japan">
+<div class="brush-slot ink-art" data-brush data-ink="library-2022-osaka-hospital" style="--ink-img:url(/assets/ink/library-2022-osaka-hospital.webp);--red-img:url(/assets/ink/library-2022-osaka-hospital-red.webp)" data-red aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">大阪の大きな病院が、電子カルテを使えなくなった</h3>
+<p class="case-meta"><span class="case-date">2022年10月31日</span><span class="case-cat">日本での攻撃</span></p>
+<p class="case-summary">2022年10月31日、大阪の大きな病院がランサムウェアの攻撃を受け、電子カルテを含む病院のシステムが使えなくなりました。救急の受け入れや予定の手術、外来を止めることになり、診療が完全に元に戻ったのは翌年1月でした。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>患者さんの電子カルテと、病院の診療システム全体。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>入り口は病院そのものではなく、給食を任されていた業者のシステムでした。保守のために置かれた接続機器の弱点と、使い回されたパスワードから広がったと報告されています。取引先とつながっている線は、どれも扉になります。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>この病院のシステムも院内にありました。手元に置くことだけでは足りません。違いが出るのは、外とつながる線の数です。外部の業者の線を必要とせず、仕事に要らないときはネットにつながっていないシステムなら、扉はずっと少なくなります。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.gh.opho.jp/pdf/reportgaiyo_v01.pdf" rel="noopener noreferrer">調査委員会報告書（概要版）, 2023年3月28日</a>、<a href="https://www.itmedia.co.jp/enterprise/spv/2303/30/news058.html" rel="noopener noreferrer">ITmedia エンタープライズ, 2023年3月30日</a></p>
+</div>
+</article>
+<article class="case" id="case-2022-nebraska-messenger" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2022-nebraska-messenger" style="--ink-img:url(/assets/ink/library-2022-nebraska-messenger.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">違法な中絶の疑いの捜査で、母と娘の私的なメッセージが警察に渡った</h3>
+<p class="case-meta"><span class="case-date">2022年8月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">アメリカ・ネブラスカ州の警察は、17歳の娘が母親の手助けで違法な中絶をした疑いで捜査していました。警察は令状を取り、ふたりのFacebookメッセンジャーでの私的なやりとりを求め、Metaはそれを差し出しました。Metaは、令状そのものには中絶のことは書かれていなかったと説明しています。メッセージは事件の中心的な証拠となり、2023年、ふたりは罪を認めました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>母と娘が交わした、メッセンジャーの私的なメッセージ。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>プラットフォームの「非公開」は、ほかの利用者から見えないという意味です。裁判所の命令から守られるという意味ではありません。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>家族や仕事の大事な話を自分の機械の中で扱えば、命令を受けて差し出す会社が間にいません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.npr.org/2022/08/12/1117092169/nebraska-cops-used-facebook-messages-to-investigate-an-alleged-illegal-abortion" rel="noopener noreferrer">NPR, 12 August 2022</a>、<a href="https://about.fb.com/news/2022/08/meta-response-nebraska-abortion-case/" rel="noopener noreferrer">Meta, 9 August 2022</a></p>
+</div>
+</article>
+<article class="case" id="case-2021-proton-ip" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2021-proton-ip" style="--ink-img:url(/assets/ink/library-2021-proton-ip.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">プライバシーを売りにするメールでも、命令でIPアドレスを記録して渡した</h3>
+<p class="case-meta"><span class="case-date">2021年9月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2021年、フランスの警察はユーロポールとスイス当局を通じて、スイスの拘束力のある命令を得ました。強いプライバシーを掲げるメールサービスのProton Mailは、フランスの気候活動家のIPアドレスを記録して渡すことになり、活動家は逮捕されました。Protonはその後、命令があればIPアドレスを記録することがあると、プライバシーポリシーに書き加えました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>その人がメールサービスに接続したときのIPアドレス。どこからつないでいるかがわかります。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>会社のプライバシーの約束は、その国の法律が始まるところで終わります。そしてそれがどの国なのか、利用者は知らないことがあります。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械で動くAIなら、どの国の法律の下にあるかは、はっきりしています。あなたの機械がある国、つまりあなたの国です。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://proton.me/blog/climate-activist-arrest" rel="noopener noreferrer">Proton, September 2021</a>、<a href="https://techcrunch.com/2021/09/06/protonmail-logged-ip-address-of-french-activist-after-order-by-swiss-authorities" rel="noopener noreferrer">TechCrunch, 6 September 2021</a></p>
+</div>
+</article>
+<article class="case" id="case-2021-line-china-korea" data-cat="policy">
+<div class="brush-slot ink-art" data-brush data-ink="library-2021-line-china-korea" style="--ink-img:url(/assets/ink/library-2021-line-china-korea.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">LINEの利⁠用⁠者データを、アプリ開発を任されていた中国・上海の会社の技術者が見られる状態だった</h3>
+<p class="case-meta"><span class="case-date">2021年3月</span><span class="case-cat">方針の変更</span></p>
+<p class="case-summary">2021年3月、LINEがアプリの開発を任せていた上海の会社の技術者が、日本の利用者のデータを見られる状態にあったこと、そして画像や動画が韓国のサーバーに保管されていたことがわかりました。個人情報保護委員会と総務省はLINEに行政指導をしました。外部への流出は確認されていませんが、多くの役所がLINEの利用を止めました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>利用者が通報した内容や公開の投稿など、日本の利用者のデータ。画像と動画のデータは韓国に保管されていました。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>日本の会社だと思っているサービスでも、データはほかの国で保管され、扱われていることがあります。そこでは、その国の法律が適用されます。利用者の多くは知りませんでした。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の事務所の機械にあるデータが、どこの国にあるかは、問うまでもありません。それを扱う人も、あなたが決めた人だけです。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.ppc.go.jp/news/press/2021/210423kouhou/" rel="noopener noreferrer">個人情報保護委員会, 2021年4月23日</a>、<a href="https://www.itmedia.co.jp/mobile/amp/2104/26/news103.html" rel="noopener noreferrer">ITmedia, 2021年4月26日</a></p>
+</div>
+</article>
+<article class="case" id="case-2019-tcard" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2019-tcard" style="--ink-img:url(/assets/ink/library-2019-tcard.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">Tカードの会員情報が、令状なしで捜査機関に渡されていた</h3>
+<p class="case-meta"><span class="case-date">2019年1月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">Tポイントを運営するカルチュア・コンビニエンス・クラブ（CCC）は、2012年から、裁判官の令状がなくても、警察などからの「捜査関係事項照会」という任意の書面だけで、会員の情報を捜査機関に提供していました。2019年1月に報じられたあと、CCCは方針を見直すあいだ、令状がある場合にだけ応じるとしました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>名前、住所、生年月日、ポイントの履歴、レンタルした作品の題名や店舗など。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>日本では、警察からの書面1枚で、会社があなたの情報を渡すことがあります。会社が持っているものが、渡されうるものです。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>会社が持っていない情報は、渡しようがありません。お客様の名簿や記録を自分の事務所に置いておけば、照会の書面が外の会社に届いても、そこにはありません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://current.ndl.go.jp/car/37533" rel="noopener noreferrer">国立国会図書館 カレントアウェアネス</a>、<a href="https://www.itmedia.co.jp/news/article/1901/30/1190130044/" rel="noopener noreferrer">ITmedia, 2019年1月30日</a></p>
+</div>
+</article>
+<article class="case" id="case-2018-cloud-act" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2018-cloud-act" style="--ink-img:url(/assets/ink/library-2018-cloud-act.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">アメリカの「CLOUD法」:アメリカの会社は、海外に置いたデータも差し出す義務がある</h3>
+<p class="case-meta"><span class="case-date">2018年3月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">アメリカの検察が、マイクロソフトがアイルランドのデータセンターに保管していたメールを求めたとき、マイクロソフトは「アメリカの令状は国境で止まる」として拒みました。裁判は最高裁まで進みましたが、2018年3月、議会がCLOUD法を成立させ、アメリカの事業者は管理するデータを、どこに保管していても差し出さなければならないと定めました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>アメリカの会社が管理するすべてのデータ。保管場所が日本でも同じです。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>「サーバーは日本にあります」と言われても、アメリカの会社のデータがアメリカの手の届かない所にあるとは限りません。事業者がアメリカの会社なら、東京にあるあなたのデータにも、アメリカの法律が届きます。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>自分の機械のデータは、どこの国の会社の「管理」の下にもありません。届くのは、あなたの国の法律だけです。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.justice.gov/cloudact" rel="noopener noreferrer">US Department of Justice, CLOUD Act</a>、<a href="https://techcrunch.com/2018/04/17/supreme-court-dismisses-warrant-case-against-microsoft-after-cloud-act-renders-it-moot" rel="noopener noreferrer">TechCrunch, 17 April 2018</a></p>
+</div>
+</article>
+<article class="case" id="case-2016-apple-fbi" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2016-apple-fbi" style="--ink-img:url(/assets/ink/library-2016-apple-fbi.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">FBIの求めで、裁判所がアップルに「iPhoneを開ける道具を作れ」と命じた</h3>
+<p class="case-meta"><span class="case-date">2016年2月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2016年、カリフォルニア州サンバーナーディーノの銃撃事件のあと、FBIは裁判所から、犯人の仕事用iPhoneのパスコードを回避する新しいソフトウェアを作るよう、アップルに命じる命令を得ました。アップルは拒み、法廷で争いました。審理の前日、司法省は訴えを取り下げました。別の方法でiPhoneを開けたからで、誰が手を貸したのかは明かされていません。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>1台のiPhoneの中にあるすべてのもの。ただし命令が求めたのは、データではなく、それを開ける道具そのものでした。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>政府は会社に、持っているものを渡すよう命じるだけでなく、中に入る方法を作るよう命じることもできます。会社が抵抗しても、別の誰かの手でデータに届くことがあります。この問題は、法律の上ではまだ決着していません。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>大切な情報を外の会社に預けなければ、その会社が入り口を作るよう命じられても、そこにあなたの情報はありません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.apple.com/customer-letter/" rel="noopener noreferrer">Apple, "A Message to Our Customers", 16 February 2016</a>、<a href="https://techcrunch.com/2016/03/28/justice-department-drops-lawsuit-against-apple-over-iphone-unlocking-case" rel="noopener noreferrer">TechCrunch, 28 March 2016</a></p>
+</div>
+</article>
+<article class="case" id="case-2013-prism" data-cat="legal">
+<div class="brush-slot ink-art" data-brush data-ink="library-2013-prism" style="--ink-img:url(/assets/ink/library-2013-prism.webp)" aria-hidden="true"></div>
+<div class="case-body">
+<h3 class="case-title">スノーデンの告発:アメリカの情報機関が、大手IT企業の利⁠用⁠者のデータを集めていた</h3>
+<p class="case-meta"><span class="case-date">2013年6月</span><span class="case-cat">法的な請求</span></p>
+<p class="case-summary">2013年6月6日、イギリスのガーディアン紙とワシントン・ポスト紙は、NSAの契約職員だったエドワード・スノーデン氏が持ち出した文書をもとに、「PRISM」という計画を報じました。NSAとFBIが、Google、Facebook、マイクロソフト、アップルなどアメリカの9社から、外国の利用者のメールやチャット、写真、ファイルを集めていたというものです。各社はサーバーへの「直接のアクセス」を否定しましたが、アメリカ政府は計画があることを認め、国外の外国人を対象にした合法なものだと説明しました。</p>
+<div class="case-more">
+<dl class="case-parts">
+<div class="case-part"><dt>どんなデータか</dt><dd>外国の利用者のメール、チャット、写真、ファイル。</dd></div>
+<div class="case-part"><dt>意味すること</dt><dd>アメリカの外に住む人にとって、これがいちばんわかりやすい例です。これを認めている法律（外国情報監視法702条）は外国人を対象にしていて、日本の利用者はみなそれにあたります。702条は今も有効で、2024年に延長されました。</dd></div>
+<div class="case-part"><dt>手元にあったら</dt><dd>アメリカの会社のサーバーを通らない情報は、アメリカの情報機関がその会社から集めることはできません。</dd></div>
+</dl>
+</div>
+<p class="case-sources"><span class="sources-label">出典</span><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data" rel="noopener noreferrer">The Guardian, 6 June 2013</a>、<a href="https://www.npr.org/sections/thetwo-way/2013/06/06/189321612/nsa-reportedly-mines-servers-of-u-s-internet-firms-for-data" rel="noopener noreferrer">NPR, 6 June 2013</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<div class="act-boundary b-calm-tall" aria-hidden="true" style="--b-from:#1a1a1a;--b-to:#F2EFE7;--b-art-op:0.24"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-village.webp" alt=""></div><section id="words" class="stop act-6 act-last stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="words" style="--ink-img:url(/assets/ink/words.webp);--red-img:url(/assets/ink/words-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="二十">二十</span>
+<p class="kicker" aria-hidden="true">Words worth knowing</p>
+<h2>知っておきたい言葉</h2>
+<dl class="glossary">
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-1" style="--ink-img:url(/assets/ink/word-1.webp)" aria-hidden="true"></div><dt class="glossary-term">クラウド</dt><dd>インターネットの向こうにある、他人のコンピューター。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-2" style="--ink-img:url(/assets/ink/word-2.webp)" aria-hidden="true"></div><dt class="glossary-term">データセンター</dt><dd>そのコンピューターが置かれている建物。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-3" style="--ink-img:url(/assets/ink/word-3.webp)" aria-hidden="true"></div><dt class="glossary-term">AIモデル</dt><dd>AIの頭脳。とても大きな一つのファイルとして保存されている。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-4" style="--ink-img:url(/assets/ink/word-4.webp)" aria-hidden="true"></div><dt class="glossary-term">オープンモデル</dt><dd>つくった会社が、誰でも無料でダウンロードして使えるようにしているモデル。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-5" style="--ink-img:url(/assets/ink/word-5.webp);--red-img:url(/assets/ink/word-5-red.webp)" data-red aria-hidden="true"></div><dt class="glossary-term">オフラインAI（ローカルAI<span class="pk-r">）</span></dt><dd>自分の持っているコンピューターで動き、インターネットなしで働くAIモデル。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-6" style="--ink-img:url(/assets/ink/word-6.webp)" aria-hidden="true"></div><dt class="glossary-term">ハードウェア</dt><dd>機械そのもの。オフラインAIでいえば、エンジン。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-7" style="--ink-img:url(/assets/ink/word-7.webp)" aria-hidden="true"></div><dt class="glossary-term">メモリ</dt><dd>コンピューターが一度に頭の中に置いておける量。AIにとって、いちばん大事な数字。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-8" style="--ink-img:url(/assets/ink/word-8.webp);--red-img:url(/assets/ink/word-8-red.webp)" data-red aria-hidden="true"></div><dt class="glossary-term">AIエージェント</dt><dd>質問に答えるだけでなく、あなたの代わりに作業をしてくれるAI。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-9" style="--ink-img:url(/assets/ink/word-9.webp)" aria-hidden="true"></div><dt class="glossary-term">暗号化</dt><dd>鍵を持っている人だけが読めるように、情報をかき混ぜておくこと。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-10" style="--ink-img:url(/assets/ink/word-10.webp)" aria-hidden="true"></div><dt class="glossary-term">バックアップ</dt><dd>もとのものがなくなったときのための、安全な二つ目の控え。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-11" style="--ink-img:url(/assets/ink/word-11.webp)" aria-hidden="true"></div><dt class="glossary-term">ランサムウェア</dt><dd>ファイルを使えなくして、元に戻す代わりにお金を要求する犯罪のソフト。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-12" style="--ink-img:url(/assets/ink/word-12.webp)" aria-hidden="true"></div><dt class="glossary-term">提出命令（サブピーナ<span class="pk-r">）</span></dt><dd>情報を差し出すよう求める法的な命令。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-13" style="--ink-img:url(/assets/ink/word-13.webp)" aria-hidden="true"></div><dt class="glossary-term">透明性レポート</dt><dd>政府からの利用者データの請求件数を、会社がまとめて公表したもの。</dd></div>
+<div class="glossary-row" tabindex="0"><div class="glossary-art ink-art" data-brush data-ink="word-14" style="--ink-img:url(/assets/ink/word-14.webp);--red-img:url(/assets/ink/word-14-red.webp)" data-red aria-hidden="true"></div><dt class="glossary-term">個人情報保護法</dt><dd>事業者が個人情報をどう扱うべきかを定めた、日本の法律。</dd></div>
+</dl>
+</div>
+</section>
+<div class="act-boundary b-calm" aria-hidden="true" style="--b-from:#F2EFE7;--b-to:#FBFAF6;--b-art-op:0.16"><img class="boundary-art" loading="lazy" decoding="async" width="1280" height="717" src="/assets/acts/act-fields.webp" alt=""></div><section id="choice" class="stop act-7 act-first stop-open stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="choice" style="--ink-img:url(/assets/ink/choice.webp);--red-img:url(/assets/ink/choice-red.webp)" data-red aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="二十一">二十一</span>
+<p class="kicker" aria-hidden="true">The choice is yours</p>
+<h2>選ぶのは<span class="tight">、</span>あなたです</h2>
+<p class="statement">AIは使う価値があります<span class="tight">。</span>借りるのが理にかなうときは借りる<span class="tight">。</span>大切なときは<span class="tight">、</span>つくる<span class="pk-r">。</span></p>
+<div class="slogan-echo">
+<p class="tagline">digital independence</p>
+<p class="slogan">データを手放さない<span class="tight">、</span><br>自分の<span class="tc">AI</span></p>
+<p class="slogan-intro">自分のAI。あなたのデータは、あなたの手から離れません。</p>
+</div>
+</div>
+</section>
+<section id="contact" class="stop act-7 act-last stop-num">
+<div class="col">
+<div class="brush-slot ink-art" data-brush data-ink="contact" style="--ink-img:url(/assets/ink/contact.webp)" aria-hidden="true"></div><span class="chapter-num" aria-hidden="true" data-num="二十二">二十二</span>
+<p class="kicker" aria-hidden="true">Let's talk</p>
+<h2>お話ししましょう</h2>
+<p>あなたのことと、AIに手伝ってほしいことを、少しお聞かせください。まずは会話から始めます。<span class="emphasis">お約束は何もいりません</span>。</p>
+<div class="contact">
+<div class="contact-photo"><picture><source type="image/webp" srcset="/assets/who-blend-480.webp 480w, /assets/who-blend-768.webp 768w" sizes="(min-width:1024px) 320px, 240px"><img src="/assets/who-photo.jpg" width="768" height="1024" alt="デービッド・ギャンの写真" loading="lazy" decoding="async"></picture></div>
+<div class="contact-rows">
+<p class="contact-name">David Gann</p>
+<p class="contact-row"><span class="contact-label">メール</span>
+<a class="contact-link" href="mailto:david@gann.co.jp">david@gann.co.jp</a></p>
+<p class="contact-row"><span class="contact-label">電話</span>
+<a class="contact-link" href="tel:+81267486365">0267-48-6365</a></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div class="closing">
+<div class="closing-enso ink-art" data-ink="closing" style="--ink-img:url(/assets/ink/closing.webp)" aria-hidden="true"></div>
+<p class="closing-slogan">データを手放さない<span class="tight">、</span><br>自分の<span class="tc">AI</span></p>
+</div>
+<footer class="site-footer">
+<div class="col">
+<svg class="wordmark wordmark-footer" aria-hidden="true" focusable="false" viewBox="4.88 17.16 589.45 101.27"><use href="#ganko-mark"/></svg>
+<p class="footer-copy">© 2026 株式会社頑固</p>
+<p class="footer-domain"><a href="/">gann.co.jp</a></p>
+<p class="footer-privacy">このサイトは、閲覧の記録を外部に送りません（解析ツール・Cookie・外部フォントなし）。</p>
+</div>
+</footer>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
