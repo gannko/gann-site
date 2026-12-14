@@ -684,11 +684,16 @@
     [].slice.call(document
         .querySelectorAll(".ink-art,.boundary-art")).forEach(function (el) {
       /* feedback 88 F1: the arming decision at load, where the page is
-         still at the top: a mark within 1.33 screens of the load position
-         keeps the finished state, everything below it gets the stroke when
-         it arrives. The same line the fades and the old brush groups armed
-         on. */
-      el.__inkArmed = !reduce && belowFold(el, window.innerHeight * 1.33);
+         still at the top: a mark the reader cannot see at load gets the
+         stroke when it arrives, a mark visible at load keeps the finished
+         state. feedback 97 F1 moved the line from 1.33 screens to the fold
+         itself: the third of a screen below the fold kept the first
+         drawing on the page (the ensō at stop 一, top 886 on a 390 phone)
+         finished for every reader, and it is the drawing that matters
+         most. The fades and the wipe keep their 1.33 line — they arm
+         early so they can arrive before the reader; a stroke is a
+         performance and belongs to the arrival. */
+      el.__inkArmed = !reduce && belowFold(el, window.innerHeight);
       ioMask.observe(el);
       ioStroke.observe(el);
     });
