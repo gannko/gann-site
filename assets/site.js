@@ -30,6 +30,24 @@
       brand.classList.toggle("is-hidden", r.bottom > 80);
     }
     if (cue) cue.classList.toggle("is-gone", window.scrollY >= 40);
+    /* round 203: the reading line under the header takes the lit red
+       while a sumi ground is under it (the ink red sits at ~2.9:1 on
+       the dark acts). Geometry, not a hit-test: the stops land 72px
+       down, so the header's line often sits over an act boundary, and
+       a boundary is not a section. The line switches at the section
+       edge, where the ground is already fully dark (or fully paper). */
+    if (header) {
+      var ly = header.getBoundingClientRect().bottom + 3;
+      var onSumi = false;
+      for (var s = 0; s < sections.length; s++) {
+        var sr = sections[s].getBoundingClientRect();
+        if (sr.top <= ly && ly < sr.bottom) {
+          onSumi = sections[s].classList.contains("sumi");
+          break;
+        }
+      }
+      header.classList.toggle("on-sumi", onSumi);
+    }
     var cur = null;
     if (sections.length) {
       for (var i = 0; i < sections.length; i++) {

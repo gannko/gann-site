@@ -1098,6 +1098,15 @@ h1.slogan{
       from{transform:scaleX(0)}
       to{transform:scaleX(1)}
     }
+    /* round 203: over the sumi grounds the ink red sits at ~2.9:1 and
+       loses its meaning — the one red on the page that does. The script
+       marks the header while a .stop.sumi is under it, and the stroke
+       takes the lit red the dark acts already use for their other reds
+       (--red-lit, ~5:1 on the same ground). No script, no switch: the
+       line stays the ink red it is today. */
+    .site-header.on-sumi::after{
+      background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%204'%20preserveAspectRatio='none'%3E%3Cpath%20d='M0.5%202.2%20Q%2030%201.2%2060%202.1%20T%2099.5%201.9'%20fill='none'%20stroke='%23E86053'%20stroke-width='2.4'%20stroke-linecap='round'/%3E%3C/svg%3E");
+    }
   }
 }
 
