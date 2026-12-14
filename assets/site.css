@@ -2811,6 +2811,27 @@ body.lang-en .case-meta .case-cat::before{margin:0 .35em}
   from{-webkit-mask-position:center,100% 0;mask-position:center,100% 0}
   to{-webkit-mask-position:center,0 0;mask-position:center,0 0}
 }
+/* round 237: the resting state must not keep the reveal layer. WebKit's
+   legacy -webkit-mask-composite leaks the two-layer mask's canvas edges
+   at rest — a hairline frame, dark at the left, faint above and below,
+   around the slot box — while Chromium's mask-composite:intersect stays
+   clean. The wipe is a performance: once its stroke has spent itself the
+   drawing is ink on paper again, one layer, the state every engine has
+   shown plain since the beginning. site.js adds .brush-settled on
+   animationend; this rule spends the second mask layer and returns the
+   slot to the base single-layer mask. */
+.ink-art.brush-settled::before{
+  -webkit-mask-image:var(--ink-img);mask-image:var(--ink-img);
+  -webkit-mask-size:contain;mask-size:contain;
+  -webkit-mask-position:center;mask-position:center;
+  -webkit-mask-composite:source-over;mask-composite:add;
+}
+.ink-art[data-red].brush-settled::after{
+  -webkit-mask-image:var(--red-img);mask-image:var(--red-img);
+  -webkit-mask-size:contain;mask-size:contain;
+  -webkit-mask-position:center;mask-position:center;
+  -webkit-mask-composite:source-over;mask-composite:add;
+}
 /* feedback 70 F2 / 64 F3 — the finishing trim: hold the ink masks back
    until their stop approaches. A fresh load fetched all ~94 mask webps
    (~1 MB) at parse, because every .ink-art::before resolves its
@@ -3107,3 +3128,61 @@ body.lang-en .case-meta .case-cat::before{margin:0 .35em}
    opening of the answer, not the answer's last lines */
 .two-chat-painted.still .tc-feed,.two-chat-painted:not(.tc-live) .tc-feed{justify-content:flex-start}
 /* two-chat-css:end */
+
+/* ---------- David, 15 Dec: the first screen on computers ----------
+   The slogan stands vertical on both pages, in the handwritten face
+   (Nagomi with its outline) at the large slogan size, written in top to
+   bottom. "digital independence" keeps its face at twice the size with
+   wider tracking. The line under the slogan is gone (build). The name
+   (wordmark + tagline) and the vertical slogan sit side by side as one
+   pair centred on the page; the slogan's size is capped so its longer
+   column fits on one screen. Nagomi has no vertical forms, so the ー is
+   turned upright and the 、 lifted into the upper right of its cell by
+   hand. Phones keep the horizontal slogan. */
+@media screen and (min-width:1024px){
+  .stop-opening .opening{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content:center;
+    align-items:center;
+    column-gap:clamp(48px,5vw,80px);
+    min-height:calc(100svh - 140px);
+    position:relative;
+  }
+  .stop-opening .opening-name{text-align:center}
+  .stop-opening .scroll-cue{position:absolute;left:50%;bottom:0;translate:-50% 0}
+  html[lang] .stop-opening h1.slogan{
+    position:static;
+    margin:0;
+    writing-mode:vertical-rl;
+    font-family:var(--font-head);
+    font-weight:400;
+    font-synthesis:none;
+    -webkit-text-stroke:var(--head-stroke) currentColor;
+    font-size:min(var(--fs-slogan), calc((100svh - 190px) / 10.6));
+    letter-spacing:0.04em;
+    line-height:1.5;
+    text-wrap:wrap;
+    text-align:start;
+    animation:slogan-wipe-v .7s ease-out 1.6s both;
+    -webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 60%);
+    mask-image:linear-gradient(180deg,#000 40%,transparent 60%);
+    -webkit-mask-size:100% 300%;
+    mask-size:100% 300%;
+    -webkit-mask-repeat:no-repeat;
+    mask-repeat:no-repeat;
+    -webkit-mask-position:0 100%;
+    mask-position:0 100%;
+  }
+  html[lang] .stop-opening h1.slogan .tc{text-combine-upright:all}
+  html[lang] .stop-opening h1.slogan .vr{display:inline-block;transform:rotate(90deg)}
+  html[lang] .stop-opening h1.slogan .tight{
+    margin:0;
+    display:inline-block;
+    transform:translate(0.55em,-0.6em);
+  }
+  .stop-opening .tagline{font-size:36px;letter-spacing:0.24em;margin-bottom:0}
+}
+@media screen and (min-width:1024px) and (prefers-reduced-motion:reduce){
+  html[lang] .stop-opening h1.slogan{animation:none;-webkit-mask-image:none;mask-image:none}
+}

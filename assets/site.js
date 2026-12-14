@@ -666,6 +666,21 @@
       }
     });
   }
+  /* round 237: when the stroke's animation ends, the drawing rests. The
+     resting state must be the single-layer ink mask, not the two-layer
+     mask the stroke wore: WebKit's legacy mask-composite leaks the
+     reveal layer's edges as a hairline frame around the slot box at rest
+     (Chromium's intersect does not). One listener, scoped to the ink
+     slots, spends the reveal layer via .brush-settled in the CSS. The
+     event fires on the host element with pseudoElement set for the
+     ::before/::after layers; under reduced motion and without script the
+     stroke never runs and the class never lands. */
+  document.addEventListener("animationend", function (e) {
+    if (e.animationName === "brush-wipe" && e.target &&
+        e.target.classList && e.target.classList.contains("ink-art")) {
+      e.target.classList.add("brush-settled");
+    }
+  });
   if ("IntersectionObserver" in window) {
     var ioMask = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
