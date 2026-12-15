@@ -1261,7 +1261,7 @@ h1.slogan{
      12% is the meeting point: the comma's ink stays 8px clear of the
      band and the columns sit 10px left of the mass — centred as far as
      this ensō reads centred without redrawing it (a finer brush would
-     widen the hole and allow the last few pixels; reported to Claude
+     widen the hole and allow the last few pixels; reported to the auditor
      in the round report).
      Phones and the en page keep the ring where it is — there the slogan
      is a wide horizontal line and the offset reads as the ensō's own
@@ -1738,7 +1738,7 @@ main{display:flow-root}
 .stop-open p:not(.kicker){margin-bottom:var(--s5)}
 /* the glossary becomes a grid of laid cards on computers: two across to
    1439px, three from 1440px. Each card simply starts with its word until
-   Claude supplies input/drawings/word-<n>.svg (build.py inlines it then). */
+   the auditor supplies input/drawings/word-<n>.svg (build.py inlines it then). */
 @media (min-width:1024px){
   .glossary{
     display:grid;
@@ -1792,6 +1792,13 @@ main{display:flow-root}
 
 .dated{list-style:none;padding:0;margin:var(--s4) 0}
 .dated li{margin:0 0 var(--s3)}
+/* TP-29 (teaching 15 Dec): the dated list's quantity+counter tokens ship
+   in a .nb span (build.py keep_dur) — 「約3か月」 broke inside as
+   「約3か / 月止まりました。」 at 430 in both engines (WebKit has no
+   auto-phrase; Chromium's dictionary does not know the mixed phrases).
+   nowrap makes the token one unit in every engine, the term_ja pattern
+   from feedback 94. The words are unchanged. */
+.nb{white-space:nowrap}
 .dated-year{
   display:block;
   font-weight:700;
@@ -3017,7 +3024,7 @@ body.lang-en .case-meta .case-cat::before{margin:0 .35em}
 
 /* ---------- the painted cloud / offline figure (feedback 61, rebuilt 64/65) ---------- */
 /* two-chat-css:begin — input/two-chat/two-chat-painted.css, spliced into dist by build.py */
-/* the cloud / offline figure, painted (Claude, 14 Dec; see two_chat_painted.py) */
+/* the cloud / offline figure, painted (the auditor, 14 Dec; see two_chat_painted.py) */
 .two-chat-painted .tc-stage{
   position:relative;width:100%;aspect-ratio:400/360;
   container-type:inline-size;
